@@ -13,6 +13,15 @@ export default defineConfig({
   // en een inline element op een nieuwe regel: "Wie in je<a>ledenadministratie</a>".
   // true is het gedrag van Astro 5 en 6.
   compressHTML: true,
+  vite: {
+    build: {
+      // Vite 8 mikt standaard op Safari 16.4, en Lightning CSS schrijft dan
+      // @media(max-width:840px) om naar @media (width<=840px). Safari en iOS
+      // vóór 16.4 slaan zo'n regel helemaal over: geen mobiele layout, geen
+      // hamburgermenu. Met dit doel blijft de oude schrijfwijze staan.
+      cssTarget: ['chrome100', 'edge100', 'firefox100', 'safari14', 'ios14'],
+    },
+  },
   build: {
     // De volledige CSS is ~10 KB: inline scheelt een render-blokkerende request
     // en de site heeft geen tweede pagina-bezoek dat van caching zou profiteren.
