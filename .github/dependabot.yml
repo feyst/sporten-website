@@ -1,0 +1,26 @@
+###
+# Dependabot voor de website. Tot december 2026 stond hij hier uit, en zakte
+# Astro twee majors weg (5.18 tegen 7.5) met een kritieke melding die alleen in
+# 7.x is opgelost.
+#
+# - npm: minor/patch gebundeld in één PR per week; een major komt los, want
+#   die vraagt een eigen afweging (zie bij Astro 7 de compressHTML-val in
+#   astro.config.mjs).
+# - github-actions: maandelijks.
+###
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 3
+    groups:
+      npm:
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
