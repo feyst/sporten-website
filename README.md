@@ -66,11 +66,16 @@ de eerste. Die tabel is met `:has(th:nth-child(4))` gekozen: hij is de enige met
 kolommen. Lange woorden breken daar met een koppelteken af (`hyphens: auto`, de pagina
 staat op `lang="nl"`) en niet met `overflow-wrap`, dat midden in een woord knipt.
 
-Het script schrijft elk document twee keer, met dezelfde bytes: `<naam>.pdf` (altijd de
-actuele versie; die links bestaan al) en `<naam>-v<versie>.pdf` (een vaste link per versie).
-**Verwijder oude `-v<n>.pdf`-bestanden nooit**: wie een eerdere versie heeft aanvaard, moet
-die kunnen terugvinden (verwerkersovereenkomst art. 12 lid 5). Hoog je de versie op, dan
-ontstaat bij de volgende `npm run pdf` vanzelf een nieuw bestand naast de oude.
+De verwerkersovereenkomst en de voorwaarden (de twee documenten waar een vereniging bij de
+registratie mee akkoord gaat) krijgen naast `<naam>.pdf` (altijd de actuele versie; die links
+bestaan al) ook `<naam>-v<versie>.pdf`: een vaste link per versie, waarvan de API de sha256
+bij elk akkoord vastlegt. **Zo'n `-v<n>.pdf` wordt nooit overschreven en nooit verwijderd**:
+wie een eerdere versie heeft aanvaard, moet precies die kunnen terugvinden
+(verwerkersovereenkomst art. 12 lid 5). Bestaat hij al met dezelfde inhoud (het tijdstip van
+drukken telt niet mee), dan slaat het script hem stil over; wijkt de inhoud af, dan blijft hij
+staan, meldt het script "hoog de versie op" en eindigt het met exitcode 1. Zonder versieregel
+in zo'n document stopt het script. Hoog je de versie op, dan ontstaat bij de volgende
+`npm run pdf` vanzelf een nieuw bestand naast de oude.
 
 **Wijzig je de tekst, druk de pdf dan opnieuw** — hij staat in git en volgt niet
 vanzelf. De versie staat in beide, dus een verschil is zichtbaar.
