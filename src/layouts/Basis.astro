@@ -90,10 +90,10 @@ const siteData = JSON.stringify({
           <div class="keuze">
             <a href="https://app.sporten.app"><b>Voor leden</b><small>De app: agenda en aanmelden</small></a>
             <a href="https://portal.sporten.app"><b>Voor bestuur</b><small>Beheerportaal; leden dienen hier ook declaraties in</small></a>
-            <p class="nieuw">Nog geen account voor je vereniging? <a href={registreren}>Registreer haar hier.</a></p>
+            <p class="nieuw">Nog geen account voor je vereniging? <a class="nieuw-link" href={registreren}>Registreer haar hier.</a></p>
           </div>
         </details>
-        <a class="knop reg-desktop" href={registreren}>Registreer je vereniging</a>
+        <a class="knop reg-desktop" href={registreren} aria-label="Registreer je vereniging"><span class="reg-lang">Registreer je vereniging</span><span class="reg-kort">Registreren</span></a>
       </div>
     </div>
   </header>

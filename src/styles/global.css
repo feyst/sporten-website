@@ -40,8 +40,8 @@ header.site{position:sticky;top:0;background:var(--nav-bg);backdrop-filter:blur(
 .login summary:hover{background:var(--tint)}
 .login summary:focus-visible,.knop:focus-visible{outline:2px solid var(--rood);outline-offset:2px}
 .login .keuze .nieuw{margin:6px 0 0;padding:12px 14px 6px;border-top:1px solid var(--rand);font-size:14px;color:var(--dim)}
-.login .keuze .nieuw a{display:inline;padding:0;color:var(--rood);font-weight:600;text-decoration:underline}
 .knop.reg-mobiel{display:none}
+.reg-kort{display:none}
 .hero-fijn{margin:14px 0 0!important;font-size:15px!important;color:var(--dim)}
 .tekstlink{align-self:center;color:var(--rood);font-weight:600}
 .tekstlink:hover{text-decoration:underline}
@@ -49,6 +49,10 @@ header.site{position:sticky;top:0;background:var(--nav-bg);backdrop-filter:blur(
 .login .keuze a{display:block;padding:12px 14px;border-radius:8px;color:var(--tekst)}
 .login .keuze a:hover{background:var(--vlak)}
 .login .keuze b{display:block;font-size:15px}
+/* De registratielink in de tekstregel onderaan is geen menukeuze: zonder eigen stijl erft hij
+   blok, padding en het grijze hovervlak van `.login .keuze a` hierboven. */
+.login .keuze .nieuw .nieuw-link{display:inline;padding:0;border-radius:0;color:var(--rood);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.login .keuze .nieuw .nieuw-link:hover{background:none;color:var(--rood-donker);text-decoration-thickness:2px}
 .login .keuze small{color:var(--dim);font-size:13px}
 
 /* ===== knoppen en badges ===== */
@@ -153,13 +157,25 @@ footer{border-top:1px solid var(--rand);padding:28px 0;font-size:14px;color:var(
 footer .container{display:flex;gap:20px;flex-wrap:wrap}
 footer a:hover{color:var(--tekst)}
 
+/* Tussen het mobiele breekpunt en ~960px past de volledige knoptekst niet naast menu en
+   inloggen: de menurij zakte dan onder het logo. Korte tekst en iets krappere tussenruimte;
+   de volledige naam blijft het toegankelijke label (aria-label in Basis.astro). */
+@media(max-width:960px){
+ .nav,.links{gap:16px}
+ .links ul{gap:16px}
+ .reg-lang{display:none}
+ .reg-kort{display:inline}
+}
+
 /* ===== mobiel ===== */
 @media(max-width:840px){
  .hero .container,.leden .container{grid-template-columns:1fr}
  .kaarten,.stappen,.contact-rij{grid-template-columns:1fr}
  .hero-beeld{order:-1}
- .hamburger{display:block;margin-left:4px}
- .knop.reg-mobiel{display:inline-block;margin-left:auto;padding:7px 14px;font-size:14px}
+ /* Logo, knop en hamburger moeten op 320px op één regel passen (gemeten in de PR). */
+ .nav{gap:12px}
+ .hamburger{display:block;margin-left:0;padding:8px}
+ .knop.reg-mobiel{display:inline-block;margin-left:auto;padding:6px 12px;font-size:14px;white-space:nowrap}
  .knop.reg-desktop{display:none}
  /* Checkbox alleen visueel verbergen: focusbaar met toetsenbord, spatie schakelt het menu. */
  .menu-check{display:block;position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
@@ -171,6 +187,12 @@ footer a:hover{color:var(--tekst)}
  .login{margin-top:12px}
  .login summary{display:block;text-align:center}
  .login .keuze{position:static;box-shadow:none;margin-top:8px;min-width:0}
+}
+/* Kleinste telefoons (320–380px): pas op één regel met ook nog een zichtbare scrollbalk. */
+@media(max-width:380px){
+ .container.nav{padding:0 16px}
+ .nav{gap:8px}
+ .knop.reg-mobiel{padding:6px 10px;font-size:13px}
 }
 
 /* ===== gedeelde bouwstenen voor de pagina's uit het positioneringsvoorstel =====
