@@ -1,5 +1,6 @@
 ---
 import Basis from '../../layouts/Basis.astro';
+import { registreren } from '../../data/registreren';
 import WhatsAppLink from '../../components/WhatsAppLink.astro';
 
 const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
@@ -163,7 +164,8 @@ const structuredData = JSON.stringify({
       <h2>Het nieuwe collegejaar voorbereiden?</h2>
       <p class="sectie-intro">Plan een half uur videobellen, dan laten we zien hoe de overdracht eruitziet.</p>
       <div class="cta-rij">
-        <a class="knop" href="mailto:info@sporten.app?subject=Videobellen%20over%20onze%20studentenvereniging">Plan een gesprek</a>
+        <a class="knop" href={registreren}>Registreer je vereniging</a>
+        <a class="knop rand" href="mailto:info@sporten.app?subject=Videobellen%20over%20onze%20studentenvereniging">Plan een gesprek</a>
         <a class="knop rand" href={`${basis}prijzen/`}>Bekijk de prijzen</a>
         <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
       </div>

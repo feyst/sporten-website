@@ -12,6 +12,7 @@
 // ondersteunt geen CSS-paginanummers (de margin-boxen uit Paged Media), en zonder
 // paginanummer kun je in een overeenkomst niet naar een bladzijde verwijzen.
 
+import { copyFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 
 const BASIS = process.env.PDF_BASIS ?? 'http://localhost:4399';
@@ -56,7 +57,11 @@ for (const { pad, naam } of documenten) {
     footerTemplate: voettekst(`Sporten.app — ${naam}, versie ${versie}`),
     margin: { top: '18mm', bottom: '20mm', left: '20mm', right: '20mm' },
   });
-  console.log(`${pad}.pdf — versie ${versie}`);
+  // Daarnaast een vaste kopie per versie, met exact dezelfde bytes. Oude versies blijven
+  // staan: een vereniging die een eerdere versie heeft aanvaard moet die kunnen terugvinden
+  // (verwerkersovereenkomst art. 12 lid 5). De ongeversioneerde naam blijft de actuele.
+  await copyFile(`public/documenten/${pad}.pdf`, `public/documenten/${pad}-v${versie}.pdf`);
+  console.log(`${pad}.pdf en ${pad}-v${versie}.pdf — versie ${versie}`);
 }
 
 await browser.close();

@@ -34,10 +34,17 @@ header.site{position:sticky;top:0;background:var(--nav-bg);backdrop-filter:blur(
 .links a{font-size:15px;color:var(--dim)}
 .links a:hover{color:var(--tekst)}
 .login{position:relative}
-.login summary{list-style:none;cursor:pointer;display:inline-block;background:var(--rood);color:#fff;padding:9px 20px;border-radius:8px;font-weight:600}
+.login summary{list-style:none;cursor:pointer;display:inline-block;background:transparent;color:var(--rood);border:1.5px solid var(--rood);padding:8px 18px;border-radius:8px;font-weight:600}
 .login summary::-webkit-details-marker{display:none}
 .login summary::after{content:" ▾";font-size:12px}
-.login summary:hover{background:var(--rood-donker)}
+.login summary:hover{background:var(--tint)}
+.login summary:focus-visible,.knop:focus-visible{outline:2px solid var(--rood);outline-offset:2px}
+.login .keuze .nieuw{margin:6px 0 0;padding:12px 14px 6px;border-top:1px solid var(--rand);font-size:14px;color:var(--dim)}
+.login .keuze .nieuw a{display:inline;padding:0;color:var(--rood);font-weight:600;text-decoration:underline}
+.knop.reg-mobiel{display:none}
+.hero-fijn{margin:14px 0 0!important;font-size:15px!important;color:var(--dim)}
+.tekstlink{align-self:center;color:var(--rood);font-weight:600}
+.tekstlink:hover{text-decoration:underline}
 .login .keuze{position:absolute;right:0;top:calc(100% + 8px);background:var(--kaart);border:1px solid var(--rand);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.15);min-width:260px;padding:8px;z-index:20}
 .login .keuze a{display:block;padding:12px 14px;border-radius:8px;color:var(--tekst)}
 .login .keuze a:hover{background:var(--vlak)}
@@ -151,7 +158,9 @@ footer a:hover{color:var(--tekst)}
  .hero .container,.leden .container{grid-template-columns:1fr}
  .kaarten,.stappen,.contact-rij{grid-template-columns:1fr}
  .hero-beeld{order:-1}
- .hamburger{display:block}
+ .hamburger{display:block;margin-left:4px}
+ .knop.reg-mobiel{display:inline-block;margin-left:auto;padding:7px 14px;font-size:14px}
+ .knop.reg-desktop{display:none}
  /* Checkbox alleen visueel verbergen: focusbaar met toetsenbord, spatie schakelt het menu. */
  .menu-check{display:block;position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
  .menu-check:focus-visible ~ .hamburger{outline:2px solid var(--rood);outline-offset:2px}

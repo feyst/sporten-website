@@ -66,6 +66,12 @@ de eerste. Die tabel is met `:has(th:nth-child(4))` gekozen: hij is de enige met
 kolommen. Lange woorden breken daar met een koppelteken af (`hyphens: auto`, de pagina
 staat op `lang="nl"`) en niet met `overflow-wrap`, dat midden in een woord knipt.
 
+Het script schrijft elk document twee keer, met dezelfde bytes: `<naam>.pdf` (altijd de
+actuele versie; die links bestaan al) en `<naam>-v<versie>.pdf` (een vaste link per versie).
+**Verwijder oude `-v<n>.pdf`-bestanden nooit**: wie een eerdere versie heeft aanvaard, moet
+die kunnen terugvinden (verwerkersovereenkomst art. 12 lid 5). Hoog je de versie op, dan
+ontstaat bij de volgende `npm run pdf` vanzelf een nieuw bestand naast de oude.
+
 **Wijzig je de tekst, druk de pdf dan opnieuw** — hij staat in git en volgt niet
 vanzelf. De versie staat in beide, dus een verschil is zichtbaar.
 
