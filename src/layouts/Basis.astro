@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import '../styles/global.css';
 import { organisatie } from '../data/structured';
+import { registreren } from '../data/registreren';
 import paginas from '../../design/og/paginas.json';
 
 interface Props {
@@ -73,6 +74,7 @@ const siteData = JSON.stringify({
   <header class="site">
     <div class="container nav">
       <a class="logo" href={basis}>sporten<em>.app</em></a>
+      <a class="knop reg-mobiel" href={registreren}>Registreren</a>
       <input type="checkbox" id="menu" class="menu-check" aria-label="Menu openen" />
       <label for="menu" class="hamburger" aria-hidden="true"><span></span><span></span><span></span></label>
       <div class="links">
@@ -88,8 +90,10 @@ const siteData = JSON.stringify({
           <div class="keuze">
             <a href="https://app.sporten.app"><b>Voor leden</b><small>De app: agenda en aanmelden</small></a>
             <a href="https://portal.sporten.app"><b>Voor bestuur</b><small>Beheerportaal; leden dienen hier ook declaraties in</small></a>
+            <p class="nieuw">Nog geen account voor je vereniging? <a href={registreren}>Registreer haar hier.</a></p>
           </div>
         </details>
+        <a class="knop reg-desktop" href={registreren}>Registreer je vereniging</a>
       </div>
     </div>
   </header>

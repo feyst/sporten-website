@@ -1,5 +1,6 @@
 ---
 import Basis from '../layouts/Basis.astro';
+import { registreren } from '../data/registreren';
 import WhatsAppLink from '../components/WhatsAppLink.astro';
 import { software } from '../data/structured';
 
@@ -111,6 +112,7 @@ const structuredData = JSON.stringify({
 
       <div class="aandacht">
         <p><b>De eerste twee maanden zijn gratis.</b> Je werkt meteen met je eigen leden en je eigen boekhouding, en betaalt pas daarna.</p>
+        <div class="cta-rij" style="margin-top:14px"><a class="knop" href={registreren}>Registreer je vereniging</a></div>
       </div>
       <div class="aandacht">
         <p><b>Studenten- of schoolsportvereniging?</b> Dan krijg je 40% korting: € 89, € 179 of € 329 per jaar voor Klein, Vereniging en Groot, en € 0,42 per lid (minimaal € 329) voor XL. <a href={`${basis}voor/studentenverenigingen/`}>Sporten.app voor studentensportverenigingen</a></p>
@@ -169,7 +171,8 @@ const structuredData = JSON.stringify({
       <h2>Nog een vraag over de prijs?</h2>
       <p class="sectie-intro">Stuur een mail of een appje, dan krijg je persoonlijk antwoord.</p>
       <div class="cta-rij">
-        <a class="knop" href="mailto:info@sporten.app">E-mail ons</a>
+        <a class="knop" href={registreren}>Registreer je vereniging</a>
+        <a class="knop rand" href="mailto:info@sporten.app">E-mail ons</a>
         <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
       </div>
     </div>

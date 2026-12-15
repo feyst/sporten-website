@@ -3,6 +3,7 @@ import Basis from '../layouts/Basis.astro';
 import FinancienScherm from '../components/FinancienScherm.astro';
 import ChatTelefoon from '../components/ChatTelefoon.astro';
 import StoreBadges from '../components/StoreBadges.astro';
+import { registreren } from '../data/registreren';
 import WhatsAppLink from '../components/WhatsAppLink.astro';
 import { software } from '../data/structured';
 
@@ -89,9 +90,11 @@ const structuredData = JSON.stringify({
           aantal leden.
         </p>
         <div class="cta-rij">
-          <a class="knop" href={`${basis}prijzen/`}>Bekijk de prijzen</a>
-          <a class="knop rand" href="#functies">Wat zit erin?</a>
+          <a class="knop" href={registreren}>Registreer je vereniging</a>
+          <a class="knop rand" href={`${basis}prijzen/`}>Bekijk de prijzen</a>
+          <a class="tekstlink" href="#functies">Wat zit erin?</a>
         </div>
+        <p class="hero-fijn">Binnen vijf minuten staat je vereniging klaar.</p>
       </div>
       <div class="hero-beeld">
         <FinancienScherm />
@@ -307,7 +310,8 @@ const structuredData = JSON.stringify({
       </div>
       <p class="studenten"><b>De eerste twee maanden zijn gratis.</b> Studenten- of schoolsportvereniging? Dan krijg je 40% korting. <a href={`${basis}voor/studentenverenigingen/`}>Sporten.app voor studentenverenigingen</a></p>
       <div class="cta-rij prijs-cta">
-        <a class="knop" href={`${basis}prijzen/`}>Alle prijzen en voorwaarden</a>
+        <a class="knop rand" href={`${basis}prijzen/`}>Alle prijzen en voorwaarden</a>
+        <a class="knop" href={registreren}>Registreer je vereniging</a>
       </div>
     </div>
   </section>
@@ -320,8 +324,8 @@ const structuredData = JSON.stringify({
       <div class="stappen">
         <div class="stap">
           <b>1</b>
-          <h3>Wij richten je vereniging in</h3>
-          <p>We zetten het beheerportaal voor je vereniging klaar, zodat het bestuur kan inloggen.</p>
+          <h3>Je registreert je vereniging</h3>
+          <p>In vijf minuten, zonder op ons te wachten. Daarna sta je als beheerder in het portaal.</p>
         </div>
         <div class="stap">
           <b>2</b>
@@ -336,6 +340,9 @@ const structuredData = JSON.stringify({
             Je lopende boekjaar gaat zo mee. Overzetten kost niets extra.
           </p>
         </div>
+      </div>
+      <div class="cta-rij stappen-cta">
+        <a class="knop" href={registreren}>Registreer je vereniging</a>
       </div>
     </div>
   </section>
@@ -453,6 +460,7 @@ const structuredData = JSON.stringify({
   .verhaal-beeld img { width: 100%; max-width: 360px; height: auto; border-radius: 14px; box-shadow: 0 12px 32px rgba(0, 0, 0, .14); }
   .verhaal-beeld figcaption { margin-top: 8px; font-size: 12px; color: var(--dim); }
   .prijs-cta { margin-top: 18px; }
+  .stappen-cta { margin-top: 28px; }
 
   /* De probleemkaarten dragen geen ikoon, dus de kop mag direct bovenaan staan. */
   #probleem .kaart h3 { font-size: 16px; margin-bottom: 8px; }

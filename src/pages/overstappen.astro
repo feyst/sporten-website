@@ -1,5 +1,6 @@
 ---
 import Basis from '../layouts/Basis.astro';
+import { registreren } from '../data/registreren';
 import WhatsAppLink from '../components/WhatsAppLink.astro';
 
 const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
@@ -72,8 +73,8 @@ const structuredData = JSON.stringify({
       <div class="stappen">
         <div class="stap">
           <b>1</b>
-          <h3>Wij richten je vereniging in</h3>
-          <p>We zetten het beheerportaal klaar, zodat het bestuur kan inloggen.</p>
+          <h3>Je registreert je vereniging</h3>
+          <p>In vijf minuten, zonder op ons te wachten. Daarna sta je als beheerder in het portaal.</p>
         </div>
         <div class="stap">
           <b>2</b>
@@ -101,7 +102,10 @@ const structuredData = JSON.stringify({
           </p>
         </div>
       </div>
-      <p>Nieuwe leden melden zich daarna aan via het aanmeldformulier van je vereniging, en het bestuur keurt ze goed.</p>
+      <div class="cta-rij" style="margin-top:28px">
+        <a class="knop" href={registreren}>Registreer je vereniging</a>
+      </div>
+      <p style="margin-top:20px">Nieuwe leden melden zich daarna aan via het aanmeldformulier van je vereniging, en het bestuur keurt ze goed.</p>
     </div>
   </section>
 
@@ -150,7 +154,8 @@ const structuredData = JSON.stringify({
       <h2>Overstappen bespreken?</h2>
       <p class="sectie-intro">Plan een half uur videobellen. Dan kijken we samen naar wat je nu hebt.</p>
       <div class="cta-rij">
-        <a class="knop" href="mailto:info@sporten.app?subject=Videobellen%20over%20overstappen">Plan een gesprek</a>
+        <a class="knop" href={registreren}>Registreer je vereniging</a>
+        <a class="knop rand" href="mailto:info@sporten.app?subject=Videobellen%20over%20overstappen">Plan een gesprek</a>
         <a class="knop rand" href={`${basis}prijzen/`}>Bekijk de prijzen</a>
         <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
       </div>
