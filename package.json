@@ -10,9 +10,9 @@
     "pdf": "node bin/maak-pdf.mjs"
   },
   "dependencies": {
-    "astro": "^7.5.1"
+    "astro": "^7.5.2"
   },
   "devDependencies": {
-    "playwright": "^1.66.0"
+    "playwright": "^1.66.1"
   }
 }
