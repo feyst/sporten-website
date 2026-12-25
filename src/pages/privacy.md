@@ -54,8 +54,9 @@ Daarnaast leggen wij bij het gebruik van de app en de website automatisch vast:
 - **cookies**, uitsluitend om een ingelogde gebruiker te herkennen. Wij gebruiken geen
   cookies om u te volgen en zetten geen advertentie- of statistiekdiensten in.
 
-Op het IP-adres na komen persoonsgegevens niet in onze logbestanden terecht: velden die naar
-een persoon herleiden zijn in de programmatuur als gevoelig gemarkeerd, ook in foutmeldingen.
+Het IP-adres en de browsergegevens staan ook in de logbestanden van onze servers. Andere
+persoonsgegevens houden wij daar zoveel mogelijk buiten: velden die naar een persoon
+herleiden zijn in de programmatuur als gevoelig gemarkeerd, ook in foutmeldingen.
 
 ## Kinderen
 
@@ -182,4 +183,4 @@ versienummer en een datum.
 |---|---|---|
 | 1 | 28 augustus 2026 | Eerste versie |
 | 2 | 26 november 2026 | Nieuw: melden, blokkeren en verwijderen in de clubchat; bewaren van chatberichten en meldingen, en zes maanden voor verwijderde berichten, bij "Hoe lang wij bewaren" |
-| 3 | 25 december 2026 | Verduidelijkt: het IP-adres staat wel in logbestanden, en hoe lang die blijven staan, bij "Hoe lang wij bewaren" |
+| 3 | 25 december 2026 | Verduidelijkt: IP-adres en browsergegevens staan in logbestanden, en hoe lang die blijven staan, bij "Hoe lang wij bewaren" |
