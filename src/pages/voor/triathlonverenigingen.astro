@@ -2,6 +2,7 @@
 import Basis from '../../layouts/Basis.astro';
 import { registreren } from '../../data/registreren';
 import WhatsAppLink from '../../components/WhatsAppLink.astro';
+import PortaalBeeld from '../../components/PortaalBeeld.astro';
 
 const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 
@@ -94,7 +95,14 @@ const structuredData = JSON.stringify({
         <li>Wat automatisch mag, bepaal je zelf. Onder de 50 leden bevestig je elke taak zelf.</li>
         <li>In het logboek staat wie wat wanneer heeft gedaan.</li>
       </ul>
-    </div></div>
+    </div>
+      <PortaalBeeld
+        naam="ntb-taken" breed={[1704, 1620]} smal={[780, 1938]}
+        alt="Het scherm Koppeling met NTB in het beheerportaal: bovenaan staat dat er nog 12 dagen zijn om af te melden, daaronder de leden die zijn gestopt, elk met een knop Afmelden bij de NTB"
+      >
+        De taken voor de NTB, begin december. De vereniging en de leden zijn verzonnen.
+      </PortaalBeeld>
+    </div>
   </section>
 
   <section class="vlak">
