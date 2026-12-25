@@ -1,0 +1,205 @@
+---
+import Basis from '../../layouts/Basis.astro';
+import { registreren } from '../../data/registreren';
+import WhatsAppLink from '../../components/WhatsAppLink.astro';
+
+const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+
+const titel = 'Ledenadministratie voor triathlonverenigingen | Sporten.app';
+const beschrijving =
+  'Ledenadministratie met NTB-koppeling, contributie, boekhouding en een app voor je triathlonclub. Zie elke nacht wat er bij de bond nog niet klopt.';
+
+const vragen = [
+  {
+    v: 'Krijgen jullie ons wachtwoord van mijntriathlonNL?',
+    a: 'Nee. Je logt in bij de NTB zelf en geeft daar toegang. Die toegang geldt een jaar en trek je in wanneer je wilt.',
+  },
+  {
+    v: 'Kan de koppeling per ongeluk iedereen afmelden?',
+    a: 'Nee. Raakt een ronde meer dan 10% van je leden, dan gebeurt er niets automatisch en krijg je taken om na te kijken.',
+  },
+  {
+    v: 'Hoe komen onze leden erin?',
+    a: 'Stuur ons je ledenlijst als spreadsheet, dan zetten wij hem over.',
+  },
+  {
+    v: 'Wat kost het?',
+    a: 'Je betaalt naar het aantal leden. Alle functies zitten in elke staffel. Zie de prijzen.',
+  },
+];
+
+const structuredData = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      name: titel,
+      description: beschrijving,
+      url: 'https://sporten.app/voor/triathlonverenigingen/',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://sporten.app/' },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Triathlonverenigingen',
+          item: 'https://sporten.app/voor/triathlonverenigingen/',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: vragen.map(({ v, a }) => ({
+        '@type': 'Question',
+        name: v,
+        acceptedAnswer: { '@type': 'Answer', text: a },
+      })),
+    },
+  ],
+});
+---
+
+<Basis titel={titel} beschrijving={beschrijving}>
+  <script type="application/ld+json" slot="kop" set:html={structuredData} />
+
+  <div class="container kopblok"><div class="lees">
+    <p class="kruimels">
+      <a href={basis}>Home</a><span>/</span>Triathlonverenigingen
+    </p>
+
+    <h1>De ledenadministratie voor je triathlonvereniging</h1>
+    <p>
+      Je ledenadministratie, de NTB en de contributie op één plek. Elke nacht zie je wat er bij de bond nog niet
+      klopt.
+    </p>
+    <div class="cta-rij">
+      <a class="knop" href={registreren}>Registreer je vereniging</a>
+      <a class="knop rand" href="mailto:info@sporten.app?subject=Videobellen%20over%20onze%20triathlonvereniging">Plan een gesprek</a>
+    </div>
+  </div></div>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Je ledenlijst en die van de NTB naast elkaar</h2>
+      <p>
+        Een nieuw lid staat in je spreadsheet, maar nog niet bij de bond. Iemand is gestopt, maar staat in
+        mijntriathlonNL nog als lid. Zulke verschillen vind je nu met de hand. Sporten.app zoekt ze elke nacht op en
+        zet ze klaar als taak.
+      </p>
+      <ul class="opsom">
+        <li>Aanmelden en afmelden bij de NTB doe je vanuit Sporten.app.</li>
+        <li>Bondsnummers vul je bij de start in één keer in, voor iedereen die zeker overeenkomt.</li>
+        <li>Wat automatisch mag, bepaal je zelf. Onder de 50 leden bevestig je elke taak zelf.</li>
+        <li>In het logboek staat wie wat wanneer heeft gedaan.</li>
+      </ul>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Op tijd voor 15 december</h2>
+      <p>
+        Een lidmaatschap bij de NTB loopt door tot de vereniging het opzegt, en dat kan tot en met 15 december.
+        Vergeet je iemand, dan betaalt de club een jaar extra. Vanaf 1 november telt Sporten.app de dagen af. Staan
+        er nog afmeldingen open, dan krijg je twee weken en drie dagen van tevoren een mail.
+      </p>
+      <h2>De factuur van de bond</h2>
+      <p>
+        In januari stuurt de NTB één factuur voor alle leden. Die haal je op in Sporten.app, waar hij als
+        inkoopfactuur in je <a href={`${basis}functies/boekhouding/`}>boekhouding</a> komt.
+      </p>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Contributie met de bondsafdracht erin</h2>
+      <p>
+        Je legt vast wat leden betalen: clubcontributie per lidsoort en de afdracht aan de NTB per leeftijd. Per lid
+        zie je het bedrag. Innen doe je met een factuur per mail of met automatische incasso. Meer over
+        <a href={`${basis}functies/contributie/`}>contributie en incasso</a>.
+      </p>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Zwemmen, fietsen en lopen in één agenda</h2>
+      <p>
+        Leden zien in de <a href={`${basis}functies/ledenapp/`}>app</a> welke training er is en schrijven zich in met
+        één tik. Elke training heeft een eigen chat. De trainer ziet wie er komt.
+      </p>
+    </div></div>
+  </section>
+
+  <section class="verhaal">
+    <div class="container">
+      <div>
+        <h2>Gemaakt door triatleten</h2>
+        <p>
+          Sporten.app komt uit de triatlon. Wie zwemt, fietst en loopt, traint met verschillende groepen op
+          verschillende plekken. Lees <a href={`${basis}#verhaal`}>hoe het begon</a>.
+        </p>
+        <h2>Wat het niet doet</h2>
+        <ul class="opsom kruis">
+          <li>Geen wedstrijdlicenties aanvragen. Dat doet een lid bij de NTB zelf.</li>
+          <li>Geen wedstrijduitslagen of teamindeling voor de competitie.</li>
+          <li>Geen directe koppeling met je bank. Je leest het bankafschrift in als bestand.</li>
+        </ul>
+      </div>
+      <figure class="verhaal-beeld">
+        <img
+          src={`${basis}img/oorsprong-triatlon.jpg`}
+          width="720" height="960" loading="lazy" decoding="async"
+          alt="Een van de makers van Sporten.app loopt een triatlon in het tenue van Triathlon Team Bodegraven"
+        />
+        <figcaption>Foto: Triathlon Team Bodegraven</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="vlak">
+    <div class="container">
+      <h2>Vragen van triathlonclubs</h2>
+      <div class="faq">
+        {vragen.map(({ v, a }) => (
+          <details>
+            <summary><h3>{v}</h3></summary>
+            <p>{a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Zien hoe het werkt voor je club?</h2>
+      <p class="sectie-intro">Plan een half uur videobellen, dan laten we de NTB-koppeling zien.</p>
+      <div class="cta-rij">
+        <a class="knop" href={registreren}>Registreer je vereniging</a>
+        <a class="knop rand" href="mailto:info@sporten.app?subject=Videobellen%20over%20onze%20triathlonvereniging">Plan een gesprek</a>
+        <a class="knop rand" href={`${basis}prijzen/`}>Bekijk de prijzen</a>
+        <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
+      </div>
+    </div>
+  </section>
+</Basis>
+
+<style>
+  .kopblok .cta-rij { margin-top: 20px; }
+  .verhaal .container { display: grid; grid-template-columns: 1.3fr .7fr; gap: 48px; align-items: center; }
+  .verhaal p { color: var(--dim); margin: 14px 0; max-width: 38em; }
+  .verhaal p a { color: var(--rood); }
+  .verhaal h2 + .opsom { margin-top: 14px; }
+  .verhaal ul { margin-bottom: 0; }
+  .verhaal-beeld { margin: 0; display: flex; flex-direction: column; align-items: center; }
+  .verhaal-beeld img { width: 100%; max-width: 360px; height: auto; border-radius: 14px; box-shadow: 0 12px 32px rgba(0, 0, 0, .14); }
+  .verhaal-beeld figcaption { margin-top: 8px; font-size: 12px; color: var(--dim); }
+  @media (max-width: 840px) {
+    .verhaal .container { grid-template-columns: 1fr; }
+    .verhaal-beeld img { max-width: 280px; }
+  }
+</style>

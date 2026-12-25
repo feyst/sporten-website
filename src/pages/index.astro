@@ -38,6 +38,10 @@ const vragen = [
       'Stuur ons je ledenlijst als spreadsheet, dan zetten wij hem over. Je leden krijgen daarna een mail waarmee ze inloggen. Nieuwe leden melden zich voortaan aan via het aanmeldformulier van je vereniging, en het bestuur keurt de aanmelding goed. Ouders melden hun kinderen mee aan.',
   },
   {
+    vraag: 'Is er een koppeling met onze sportbond?',
+    antwoord: `Ja, met de NTB, voor triathlonverenigingen. Je ziet elke dag wat er bij de bond niet klopt en meldt leden aan en af vanuit Sporten.app. Andere bonden zijn nog niet gekoppeld. Lees meer over <a href="${basis}voor/triathlonverenigingen/">Sporten.app voor triathlonverenigingen</a>.`,
+  },
+  {
     vraag: 'Werkt de app op iPhone en Android?',
     antwoord:
       'Ja. De app staat in Google Play en de App Store, en werkt ook in de browser op elk toestel.',
@@ -154,7 +158,7 @@ const structuredData = JSON.stringify({
         <div class="kaart">
           <div class="ikoon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
           <h3>Ledenadministratie</h3>
-          <p>Nieuwe leden melden zich aan via een formulier en jij keurt goed. Je werkt met lidsoorten en gezinnen, en zet een oud-lid zo weer terug in de ledenlijst.</p>
+          <p>Nieuwe leden melden zich aan via een formulier en jij keurt goed. Je werkt met lidsoorten en gezinnen, en zet een oud-lid zo weer terug in de ledenlijst. <a class="inzin" href={`${basis}voor/triathlonverenigingen/`}>Triathlonclub</a>? Dan leggen we je ledenlijst elke nacht naast die van de NTB.</p>
           <p class="verder"><a href={`${basis}functies/ledenadministratie/`}>Ledenadministratie →</a></p>
         </div>
         <div class="kaart">
@@ -453,6 +457,7 @@ const structuredData = JSON.stringify({
   .studenten { margin-top: 18px; color: var(--dim); font-size: 15px; }
   .studenten a { color: var(--rood); font-weight: 600; }
 
+  .kaart .inzin { color: var(--rood); }
   .verhaal .container { display: grid; grid-template-columns: 1.3fr .7fr; gap: 48px; align-items: center; }
   .verhaal p { color: var(--dim); margin: 14px 0; max-width: 38em; }
   .verhaal h3 { margin-top: 24px; }
