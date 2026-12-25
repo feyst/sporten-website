@@ -2,8 +2,8 @@
 layout: ../layouts/Juridisch.astro
 titel: 'Privacyverklaring | Sporten.app'
 beschrijving: 'Privacyverklaring van Sporten.app: welke gegevens wij van leden van sportverenigingen verwerken, waarvoor wij ze gebruiken en welke rechten u heeft.'
-versie: '2'
-datum: 26 november 2026
+versie: '3'
+datum: 25 december 2026
 ---
 
 # <span>Privacy</span>verklaring
@@ -54,8 +54,8 @@ Daarnaast leggen wij bij het gebruik van de app en de website automatisch vast:
 - **cookies**, uitsluitend om een ingelogde gebruiker te herkennen. Wij gebruiken geen
   cookies om u te volgen en zetten geen advertentie- of statistiekdiensten in.
 
-Persoonsgegevens komen niet in onze logbestanden terecht: velden die naar een persoon
-herleiden zijn in de programmatuur als gevoelig gemarkeerd, ook in foutmeldingen.
+Op het IP-adres na komen persoonsgegevens niet in onze logbestanden terecht: velden die naar
+een persoon herleiden zijn in de programmatuur als gevoelig gemarkeerd, ook in foutmeldingen.
 
 ## Kinderen
 
@@ -159,6 +159,10 @@ het verwijderen, ook uit de kopie bij een melding. Gegevens in back-ups verdwijn
 de bewaartermijn van die back-ups. De volledige regeling staat in bijlage
 1 en artikel 11 van de verwerkersovereenkomst.
 
+Voor de logbestanden van onze servers, waarin IP-adressen staan, gelden deze termijnen
+niet. Die bestanden hebben een vaste maximale omvang: is die bereikt, dan wordt het oudste
+deel automatisch gewist.
+
 ## Links naar andere websites
 
 Onze website en de app kunnen verwijzen naar sites die niet van ons zijn — bijvoorbeeld een
@@ -178,3 +182,4 @@ versienummer en een datum.
 |---|---|---|
 | 1 | 28 augustus 2026 | Eerste versie |
 | 2 | 26 november 2026 | Nieuw: melden, blokkeren en verwijderen in de clubchat; bewaren van chatberichten en meldingen, en zes maanden voor verwijderde berichten, bij "Hoe lang wij bewaren" |
+| 3 | 25 december 2026 | Verduidelijkt: het IP-adres staat wel in logbestanden, en hoe lang die blijven staan, bij "Hoe lang wij bewaren" |
