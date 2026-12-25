@@ -17,8 +17,8 @@ const pad = `${basis}img/portaal/${naam}`;
 
 <figure class="portaalbeeld" style={`--breedte:${breed[0] / 2}px`}>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset={`${pad}-smal-donker.webp`} width={smal[0]} height={smal[1]} />
-    <source media="(max-width: 600px)" srcset={`${pad}-smal-licht.webp`} width={smal[0]} height={smal[1]} />
+    <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset={`${pad}-smal-donker.webp`} width={smal[0]} height={smal[1]} />
+    <source media="(max-width: 760px)" srcset={`${pad}-smal-licht.webp`} width={smal[0]} height={smal[1]} />
     <source media="(prefers-color-scheme: dark)" srcset={`${pad}-breed-donker.webp`} width={breed[0]} height={breed[1]} />
     <img src={`${pad}-breed-licht.webp`} width={breed[0]} height={breed[1]} loading="lazy" decoding="async" alt={alt} />
   </picture>
@@ -29,7 +29,7 @@ const pad = `${basis}img/portaal/${naam}`;
   .portaalbeeld { margin: 28px 0 0; max-width: var(--breedte); }
   .portaalbeeld img { display: block; width: 100%; height: auto; border: 1px solid var(--rand); border-radius: 14px; }
   .portaalbeeld figcaption { margin-top: 10px; font-size: 14px; color: var(--dim); }
-  @media (max-width: 600px) {
-    .portaalbeeld { max-width: 390px; margin-inline: auto; }
+  @media (max-width: 760px) {
+    .portaalbeeld { max-width: 420px; margin-inline: auto; }
   }
 </style>
