@@ -2,8 +2,8 @@
 layout: ../layouts/Juridisch.astro
 titel: Subverwerkers | Sporten.app
 beschrijving: De actuele lijst met subverwerkers van Sporten.app — welke partijen wij inschakelen, welke gegevens zij zien, waar zij verwerken en met welke waarborg.
-versie: '1'
-datum: 28 augustus 2026
+versie: '2'
+datum: 29 december 2026
 ---
 
 # <span>Sub</span>verwerkers
@@ -26,6 +26,14 @@ en melden wij dat vooraf.
 | Contabo GmbH | Uitwijk: het draaien van de applicatie, de database en de bestandsopslag wanneer onze eigen apparatuur uitvalt | Alle gegevens die de Dienst verwerkt | Duitsland — geen doorgifte buiten de EER |
 | Pingen AG | Facturen en herinneringen per post versturen, voor leden die u niet per e-mail bereikt | Naam en adres van de ontvanger en de inhoud van de brief | Zwitserland, drukwerk in Nederland — adequaatheidsbesluit van de Europese Commissie voor Zwitserland |
 
+## Koppelingen die een vereniging zelf legt
+
+Een vereniging kan Sporten.app koppelen aan een dienst van een ander: haar bankrekening (via
+Igdrasil en Enable Banking), haar sportbond, haar eigen account bij Laposta, of de AI-assistent
+van een gebruiker. Zo'n koppeling staat uit tot iemand van de vereniging haar zelf legt. Deze
+partijen zijn geen subverwerkers van ons. Welke gegevens er worden uitgewisseld, staat in
+bijlage 1 van de [verwerkersovereenkomst](https://sporten.app/verwerkersovereenkomst).
+
 ## Wat wij zelf doen
 
 De applicatie, de database, de bestandsopslag en de back-ups draaien op apparatuur in eigen
@@ -38,3 +46,4 @@ lijst staat.
 | Versie | Datum | Wijziging |
 |---|---|---|
 | 1 | 28 augustus 2026 | Eerste versie |
+| 2 | 29 december 2026 | Geen nieuwe subverwerkers. Toegevoegd: uitleg over koppelingen die een vereniging zelf legt |
