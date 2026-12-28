@@ -1,0 +1,113 @@
+---
+import Artikel from '../../layouts/Artikel.astro';
+import WhatsAppLink from '../../components/WhatsAppLink.astro';
+import DeelLinks from '../../components/DeelLinks.astro';
+
+const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+
+const vragen = [
+  {
+    v: 'Kan Sporten.app gegevens uitwisselen met Sportlink?',
+    a: 'Nee, er is geen koppeling. Je kunt je ledenlijst wel uit Sportlink Club exporteren, en die zetten wij voor je over.',
+  },
+  {
+    v: 'Verliezen we de gegevens van eerdere jaren?',
+    a: 'Alleen het lopende boekjaar gaat mee. Exporteer oudere jaren voordat je de toegang tot je oude pakket kwijt bent. De financiële administratie bewaar je zeven jaar.',
+  },
+  {
+    v: 'Moeten we wachten tot het nieuwe seizoen?',
+    a: 'Nee. Overstappen naar Sporten.app kan ook midden in het boekjaar. Kies wel een rustig moment, dus niet vlak voor de contributie of de ledenvergadering.',
+  },
+];
+const bronnen = [
+  { naam: 'KNVB: ledenadministratie', url: 'https://www.knvb.nl/assist-bestuurders/regels-bepalingen/knvb-bepalingen/ledenadministratie' },
+  { naam: 'Sportlink: overzichten opvragen en exporteren', url: 'https://sportlinkservices.freshdesk.com/nl/support/solutions/articles/9000062738' },
+];
+---
+
+<Artikel slug="overstappen-van-sportlink" vragen={vragen} bronnen={bronnen} leesOok={['contributie-innen', 'automatische-incasso']}>
+  <Fragment slot="inleiding">
+    <p>
+      Of je Sportlink Club kunt vervangen, hangt af van je sportbond. Sommige bonden houden hun ledenregister bij in
+      Sportlink. Dan blijf je het voor de bond gebruiken, wat je er verder ook naast zet.
+    </p>
+  </Fragment>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Vraag eerst na wat je bond voorschrijft</h2>
+      <p>
+        De KNVB bijvoorbeeld gebruikt Sportlink Club voor de ledenadministratie. Een voetbalvereniging voert nieuwe leden
+        en wijzigingen daar zelf in. Andere bonden werken met een eigen systeem of laten de keuze aan de vereniging.
+      </p>
+      <p>Stel je bond deze vragen:</p>
+      <ul class="opsom">
+        <li>Moeten wij onze leden in Sportlink registreren, of mag het ook op een andere manier?</li>
+        <li>Welke gegevens hebben jullie van elk lid nodig?</li>
+        <li>Hebben we Sportlink nodig voor wedstrijden, spelerspassen of overschrijvingen?</li>
+        <li>Wat betalen we voor Sportlink, en via wie loopt dat contract?</li>
+      </ul>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Wat kun je vervangen, en wat niet?</h2>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Onderdeel</th><th>Schrijft je bond Sportlink voor?</th><th>Schrijft je bond niets voor?</th></tr></thead>
+          <tbody>
+            <tr><td class="nadruk">Leden melden bij de bond</td><td>Blijft in Sportlink</td><td>Zoals de bond het vraagt</td></tr>
+            <tr><td class="nadruk">Wedstrijden en overschrijvingen</td><td>Blijft in Sportlink</td><td>Zoals de bond het vraagt</td></tr>
+            <tr><td class="nadruk">Contributie en incasso</td><td>Kan in een ander pakket</td><td>Kan in een ander pakket</td></tr>
+            <tr><td class="nadruk">Boekhouding</td><td>Kan in een ander pakket</td><td>Kan in een ander pakket</td></tr>
+            <tr><td class="nadruk">Trainingen en contact met leden</td><td>Kan in een ander pakket</td><td>Kan in een ander pakket</td></tr>
+            <tr><td class="nadruk">Je eigen ledenlijst</td><td>Kan, maar je houdt er dan twee bij</td><td>Kan in een ander pakket</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="aandacht">
+        <p>
+          <b>Moet je Sportlink van je bond gebruiken?</b> Dan houd je twee ledenlijsten bij: een nieuw lid voer je op
+          twee plekken in. Reken uit of dat het waard is. Voor een voetbalvereniging die vooral een ledenlijst nodig
+          heeft, is bij Sportlink blijven meestal de verstandige keuze.
+        </p>
+      </div>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Zo stap je over</h2>
+      <ol class="opsom">
+        <li><strong>Kijk naar je contract.</strong> Zoek op wanneer je kunt opzeggen en tot wanneer je nog bij je gegevens kunt.</li>
+        <li><strong>Exporteer je ledenlijst.</strong> Overzichten uit Sportlink Club kun je exporteren als CSV-bestand of naar Excel. Je kiest zelf welke kolommen meegaan.</li>
+        <li><strong>Neem de machtigingen mee.</strong> Incasseer je al, dan heb je van elk lid het kenmerk en de datum van de machtiging nodig. Je leden hoeven dan niet opnieuw te tekenen.</li>
+        <li><strong>Bewaar de boekhouding.</strong> Exporteer de oude boekjaren en zet ze op een plek waar de volgende penningmeester erbij kan.</li>
+        <li><strong>Controleer na het overzetten.</strong> Tel de leden per lidsoort en vergelijk ze met de oude lijst. Doe hetzelfde met de banksaldi.</li>
+        <li><strong>Zeg pas daarna op.</strong> Werk liever een maand dubbel dan dat er iets ontbreekt.</li>
+      </ol>
+      <p>
+        Een ledenlijst bevat persoonsgegevens. Stuur hem niet rond in een groepsapp en verwijder de losse bestanden als de
+        overstap klaar is.
+      </p>
+      <DeelLinks url="https://sporten.app/kennisbank/overstappen-van-sportlink/" tekst="Overstappen van Sportlink: wat kan wel en wat niet?" aan="je bestuur" />
+    </div></div>
+  </section>
+
+  <section slot="afsluiting">
+    <div class="container"><div class="lees">
+      <h2>Is Sporten.app iets voor jullie?</h2>
+      <p>
+        Sporten.app doet de ledenadministratie, contributie, boekhouding en een app voor je leden. Er is een koppeling met de
+        triathlonbond (NTB), en nog niet met andere bonden. Wedstrijden en competitie zitten er niet in.
+      </p>
+    </div>
+      <div class="cta-rij" style="margin-top:20px">
+        <a class="knop" href={`${basis}overstappen/`}>Lees hoe wij je gegevens overzetten</a>
+        <a class="knop rand" href="mailto:info@sporten.app?subject=Videobellen%20over%20overstappen%20van%20Sportlink">Plan een gesprek</a>
+        <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
+      </div>
+    </div>
+  </section>
+</Artikel>

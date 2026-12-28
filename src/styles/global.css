@@ -157,15 +157,17 @@ footer{border-top:1px solid var(--rand);padding:28px 0;font-size:14px;color:var(
 footer .container{display:flex;gap:20px;flex-wrap:wrap}
 footer a:hover{color:var(--tekst)}
 
-/* Tussen het mobiele breekpunt en ~960px past de volledige knoptekst niet naast menu en
+/* Tussen het mobiele breekpunt en ~1060px past de volledige knoptekst niet naast menu en
    inloggen: de menurij zakte dan onder het logo. Korte tekst en iets krappere tussenruimte;
    de volledige naam blijft het toegankelijke label (aria-label in Basis.astro). */
-@media(max-width:960px){
+@media(max-width:1060px){
  .nav,.links{gap:16px}
  .links ul{gap:16px}
  .reg-lang{display:none}
  .reg-kort{display:inline}
 }
+/* Net boven het hamburgermenu past het zesde menupunt er niet bij; de vragen staan op home. */
+@media(min-width:841px) and (max-width:900px){.links .smal-weg{display:none}}
 
 /* ===== mobiel ===== */
 @media(max-width:840px){
@@ -219,6 +221,7 @@ footer a:hover{color:var(--tekst)}
 /* uitgelicht kader — nuance, waarschuwing, kanttekening */
 .aandacht{border:1px solid var(--rand);border-left:3px solid var(--rood);background:var(--kaart);border-radius:10px;padding:18px 20px;margin:24px 0}
 .aandacht p{color:var(--dim);font-size:15px}
+.lees .aandacht > :first-child,.aandacht > :first-child{margin-top:0}
 .aandacht b{color:var(--tekst)}
 
 /* tabel die op mobiel horizontaal scrollt in plaats van de pagina te verbreden */
@@ -228,6 +231,12 @@ table.data th,table.data td{text-align:left;padding:12px 16px;border-bottom:1px 
 table.data th{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--dim);font-weight:700;white-space:nowrap}
 table.data tr:last-child td{border-bottom:0}
 table.data td.nadruk,table.data tr.nadruk td{background:var(--tint);font-weight:600;color:var(--tekst)}
+/* Op een telefoon past een tabel met korte cellen gewoon in het scherm. */
+@media(max-width:560px){
+ .tabelwikkel.past table.data{min-width:0;font-size:14px}
+ .tabelwikkel.past table.data th,.tabelwikkel.past table.data td{padding:9px 8px}
+ .tabelwikkel.past table.data th{font-size:12px;letter-spacing:0;text-transform:none;white-space:normal;vertical-align:bottom}
+}
 table.data .getal{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 
 /* vertrouwenszegels — zelfverklaard, klikbaar naar bewijs; nadrukkelijk geen keurmerkvorm */
@@ -261,6 +270,7 @@ table.data .getal{text-align:right;white-space:nowrap;font-variant-numeric:tabul
 .lees{max-width:760px}
 .lees h2{overflow-wrap:break-word}
 .lees p,.lees li{color:var(--dim)}
+.lees p + p{margin-top:12px}
 .lees h2{font-size:22px;margin:32px 0 8px}
 .lees h2:first-child{margin-top:0}
 .lees h3{font-size:17px;margin:22px 0 6px}
@@ -271,7 +281,9 @@ table.data .getal{text-align:right;white-space:nowrap;font-variant-numeric:tabul
    eigen ruimte nodig. `.proza` droeg die padding zelf; `.lees` niet, want die kan ook
    middenin een pagina staan waar de sectie de ruimte al levert. */
 .kopblok{padding-top:56px;padding-bottom:4px}
-.lees h1{font-size:clamp(28px,4vw,40px);margin-bottom:16px}
+.lees h1{font-size:clamp(28px,4vw,40px);margin-bottom:16px;overflow-wrap:break-word}
+/* Op de smalste telefoons is "Vrijwilligersvergoeding" breder dan het scherm. */
+@media(max-width:380px){.lees h1{hyphens:auto}}
 .lees .kruimels{padding-top:0;margin-bottom:12px}
 
 /* Vier kaarten in een raster van drie laten er één alleen achter op de tweede rij.

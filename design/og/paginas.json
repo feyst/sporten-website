@@ -11,7 +11,13 @@
   { "pad": "voor/triathlonverenigingen/", "label": "Triathlon", "kop": "Ledenadministratie voor je triathlonvereniging", "sub": "Je ledenadministratie, de NTB en de contributie op één plek." },
   { "pad": "voor/studentenverenigingen/", "label": "Studentensport", "kop": "Software voor je studentensportvereniging", "sub": "Een bestuur dat elk jaar wisselt, met de ledenlijst en de boeken die blijven staan. 40% korting." },
   { "pad": "overstappen/", "label": "Overstappen", "kop": "Overstappen van Excel of een ander pakket", "sub": "Wij zetten je ledenlijst en boekhouding over, ook midden in het boekjaar." },
-  { "pad": "kennisbank/kascommissie/", "label": "Kennisbank", "kop": "Kascommissie: zo controleer je de boeken", "sub": "Een checklist en een voorbeeldverslag voor de kascommissie van je vereniging." },
+  { "pad": "kennisbank/", "label": "Kennisbank", "kop": "Kennisbank voor je vereniging", "sub": "Uitleg over contributie, incasso, vrijwilligers, de kascommissie en de NTB." },
+  { "pad": "kennisbank/vrijwilligersvergoeding/", "label": "Kennisbank", "kop": "Vrijwilligersvergoeding 2027", "sub": "De bedragen per uur, maand en jaar, met de regels en rekenvoorbeelden." },
+  { "pad": "kennisbank/contributie-innen/", "label": "Kennisbank", "kop": "Contributie innen: zo pak je het aan", "sub": "In zes stappen, van het besluit in de ledenvergadering tot het lid dat niet betaalt." },
+  { "pad": "kennisbank/automatische-incasso/", "label": "Kennisbank", "kop": "Automatische incasso voor je vereniging", "sub": "Het contract met de bank, de machtiging, de termijnen en de terugboekingen." },
+  { "pad": "kennisbank/kascommissie/", "label": "Kennisbank", "kop": "Kascommissie: zo controleer je de boeken", "sub": "Met een checklist en een voorbeeldverslag in Word." },
+  { "pad": "kennisbank/triathlonvereniging-en-ntb/", "label": "Kennisbank", "kop": "Leden aan- en afmelden bij de NTB", "sub": "De data, de tarieven van 2027 en het NTB ID voor je triathlonvereniging." },
+  { "pad": "kennisbank/overstappen-van-sportlink/", "label": "Kennisbank", "kop": "Overstappen van Sportlink", "sub": "Wat kan wel, wat niet, en waarom je eerst bij je bond navraagt." },
   { "pad": "verwerkersovereenkomst/", "label": "AVG", "kop": "Verwerkersovereenkomst", "sub": "Vooraf te lezen, akkoord bij het registreren van je vereniging." },
   { "pad": "subverwerkers/", "label": "AVG", "kop": "Subverwerkers", "sub": "Welke bedrijven we inschakelen, waarvoor, en in welk land." }
 ]

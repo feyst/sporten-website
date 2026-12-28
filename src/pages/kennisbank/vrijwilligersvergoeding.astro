@@ -1,0 +1,162 @@
+---
+import Artikel from '../../layouts/Artikel.astro';
+import WhatsAppLink from '../../components/WhatsAppLink.astro';
+import DeelLinks from '../../components/DeelLinks.astro';
+
+const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+
+const vragen = [
+  {
+    v: 'Moet je de uren van een vrijwilliger bijhouden?',
+    a: 'Nee, een urenregistratie is niet verplicht. Betaal je per training of per activiteit, dan moet je wel kunnen omrekenen wat dat per uur is. Leg daarom vast hoe lang een training duurt en hoeveel trainingen iemand gaf.',
+  },
+  {
+    v: 'Mag een trainer bij twee verenigingen een vergoeding krijgen?',
+    a: 'Ja. Elke vereniging kijkt naar wat zij zelf betaalt. Komt de trainer met alle vergoedingen samen boven het maximum, dan geeft hij die zelf op in zijn aangifte inkomstenbelasting.',
+  },
+  {
+    v: 'Telt een cadeaubon mee?',
+    a: 'Ja. Het maximum geldt voor alles wat een vrijwilliger krijgt, dus ook voor een cadeaubon of een andere vergoeding in natura.',
+  },
+  {
+    v: 'Is de vrijwilligersvergoeding in 2027 hoger dan in 2026?',
+    a: 'Alleen per uur: van € 5,75 naar € 5,90, en onder de 21 jaar van € 3,40 naar € 3,50. Het maximum per maand (€ 220) en per jaar (€ 2.200) blijft gelijk.',
+  },
+];
+const bronnen = [
+  { naam: 'Belastingdienst: vrijwilligersvergoedingen', url: 'https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/werk_en_inkomen/werken/werken-als-vrijwilliger/vrijwilligersvergoedingen/vrijwilligersvergoedingen' },
+  { naam: 'Belastingdienst: vrijwilligersregeling voor stichtingen en verenigingen', url: 'https://stichtingenvereniging.belastingdienst.nl/belastingplicht/loonheffingen/vrijwilligersregeling/' },
+];
+---
+
+<Artikel slug="vrijwilligersvergoeding" vragen={vragen} bronnen={bronnen} leesOok={['kascommissie', 'contributie-innen']}>
+  <Fragment slot="inleiding">
+    <p>
+      Een vrijwilliger van 21 jaar of ouder mag in 2027 maximaal €&nbsp;5,90 per uur krijgen, met een maximum van €&nbsp;220
+      per maand en €&nbsp;2.200 per jaar. Blijf je daaronder, dan betaalt de vrijwilliger geen belasting over de
+      vergoeding en hoeft de vereniging geen loonaangifte te doen.
+    </p>
+  </Fragment>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>De bedragen voor 2027</h2>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Jaar</th><th class="getal">Per uur, 21 jaar en ouder</th><th class="getal">Per uur, jonger dan 21</th><th class="getal">Per maand</th><th class="getal">Per jaar</th></tr></thead>
+          <tbody>
+            <tr class="nadruk"><td>2027</td><td class="getal">€&nbsp;5,90</td><td class="getal">€&nbsp;3,50</td><td class="getal">€&nbsp;220</td><td class="getal">€&nbsp;2.200</td></tr>
+            <tr><td>2026</td><td class="getal">€&nbsp;5,75</td><td class="getal">€&nbsp;3,40</td><td class="getal">€&nbsp;220</td><td class="getal">€&nbsp;2.200</td></tr>
+            <tr><td>2025</td><td class="getal">€&nbsp;5,60</td><td class="getal">€&nbsp;3,30</td><td class="getal">€&nbsp;210</td><td class="getal">€&nbsp;2.100</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        De bedragen gelden naast elkaar. Iemand die in één maand €&nbsp;300 krijgt, zit boven het maandbedrag, ook als het
+        jaartotaal ver onder de €&nbsp;2.200 blijft.
+      </p>
+      <p>
+        Heb je geen bedrag per uur of per training afgesproken? Dan kijk je alleen naar het maximum per maand en per
+        jaar, zolang het bedrag niet in verhouding staat tot de tijd die iemand erin steekt.
+      </p>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Betaal je per training? Reken het om</h2>
+      <p>
+        Veel verenigingen betalen een vast bedrag per training. De Belastingdienst rekent dat om naar een bedrag per
+        uur. Dit is per training het maximum in 2027:
+      </p>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Duur van de training</th><th class="getal">21 jaar en ouder</th><th class="getal">Jonger dan 21</th></tr></thead>
+          <tbody>
+            <tr><td>1 uur</td><td class="getal">€&nbsp;5,90</td><td class="getal">€&nbsp;3,50</td></tr>
+            <tr><td>1,5 uur</td><td class="getal">€&nbsp;8,85</td><td class="getal">€&nbsp;5,25</td></tr>
+            <tr><td>2 uur</td><td class="getal">€&nbsp;11,80</td><td class="getal">€&nbsp;7,00</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Een hoger bedrag per uur mag alleen als je kunt uitleggen dat het nog steeds geen gewoon loon is voor dat
+        werk. Twijfel je, vraag het dan na bij de Belastingdienst of bij een belastingadviseur.
+      </p>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Twee rekenvoorbeelden</h2>
+      <div class="aandacht">
+        <h3>Een trainer die onder het maximum blijft</h3>
+        <p>
+          Sam is 28 en geeft twee trainingen per week van anderhalf uur, 40 weken per jaar. Dat zijn 80 trainingen, dus
+          120 uur. Voor €&nbsp;8,85 per training krijgt Sam €&nbsp;708 per jaar. In een drukke maand met negen trainingen is
+          het €&nbsp;79,65. Alle drie de bedragen kloppen.
+        </p>
+      </div>
+      <div class="aandacht">
+        <h3>Een trainer die er met reiskosten boven komt</h3>
+        <p>
+          Robin geeft in mei 14 trainingen van twee uur, voor €&nbsp;11,80 per training. Dat is €&nbsp;165,20. De vereniging
+          betaalt ook €&nbsp;60 reiskosten. Samen is dat €&nbsp;225,20, en dat is meer dan de €&nbsp;220 per maand.
+        </p>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Wat telt mee?</h2>
+      <p>Krijgt iemand een vergoeding voor de inzet, dan tellen deze bedragen mee voor het maximum:</p>
+      <ul class="opsom">
+        <li>De vergoeding per uur, per training of per seizoen.</li>
+        <li>Reiskosten en andere onkosten die je daarnaast vergoedt.</li>
+        <li>Cadeaubonnen en andere vergoedingen in natura.</li>
+      </ul>
+      <p>Deze bedragen tellen niet mee:</p>
+      <ul class="opsom kruis">
+        <li>Spullen die iemand voor de vereniging koopt en declareert, zoals ballen of papier voor de printer. Bewaar de bon.</li>
+      </ul>
+      <p>
+        Vergoed je alléén de kosten die iemand echt maakt, zoals de exacte reiskosten, en verder niets? Dan is die
+        vergoeding onbelast en hoef je niet naar het maximum te kijken.
+      </p>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Wat als je boven het maximum komt?</h2>
+      <p>
+        Dan geldt de vrijwilligersregeling niet, en is de hele vergoeding belast. Dus niet alleen het deel dat boven het
+        maximum uitkomt. De vereniging moet dan nagaan of de vrijwilliger eigenlijk een werknemer is. Is dat zo, dan
+        houd je loonheffingen in. Is dat niet zo, dan moet je de uitbetaalde bedragen waarschijnlijk doorgeven aan de
+        Belastingdienst.
+      </p>
+      <p>Zo voorkom je dat het zover komt:</p>
+      <ul class="opsom">
+        <li>Spreek aan het begin van het seizoen af wat iemand krijgt, en of daar reiskosten bij komen.</li>
+        <li>Tel per maand op wat iemand in totaal kreeg, niet alleen aan het eind van het jaar.</li>
+        <li>Pas de bedragen per uur elk jaar in januari aan.</li>
+      </ul>
+      <DeelLinks url="https://sporten.app/kennisbank/vrijwilligersvergoeding/" tekst="Vrijwilligersvergoeding 2027: bedragen en regels" aan="je penningmeester of trainers" />
+    </div></div>
+  </section>
+
+  <section slot="afsluiting">
+    <div class="container">
+      <h2>Trainersvergoeding bijhouden zonder spreadsheet</h2>
+      <p class="sectie-intro">
+        Sporten.app telt de trainingen uit de agenda en maakt per trainer een afrekening, die de trainer zelf nakijkt.
+      </p>
+      <div class="cta-rij">
+        <a class="knop" href={`${basis}functies/vrijwilligersvergoeding/`}>Bekijk hoe het werkt</a>
+        <a class="knop rand" href="mailto:info@sporten.app?subject=Videobellen%20over%20de%20vrijwilligersvergoeding">Plan een gesprek</a>
+        <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
+      </div>
+    </div>
+  </section>
+</Artikel>

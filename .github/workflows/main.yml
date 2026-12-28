@@ -49,3 +49,11 @@ jobs:
           server: sporten.app
           username: ${{ secrets.ftp_username }}
           password: ${{ secrets.ftp_password }}
+
+      - name: 📣 Gewijzigde pagina's melden bij IndexNow
+        # Een mislukte melding mag de publicatie niet rood maken: de site staat dan al live,
+        # en Bing komt ook zonder melding langs, alleen later.
+        continue-on-error: true
+        run: node bin/indexnow.mjs "$VORIGE"
+        env:
+          VORIGE: ${{ github.event.before }}

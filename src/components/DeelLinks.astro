@@ -4,20 +4,21 @@
 interface Props {
   url: string;   // absolute production URL of the page
   tekst: string; // short text that goes along in WhatsApp and mail
+  aan: string;   // who the reader would send it to: "Stuur dit door aan ..."
 }
-const { url, tekst } = Astro.props;
+const { url, tekst, aan } = Astro.props;
 const u = encodeURIComponent(url);
 const t = encodeURIComponent(tekst);
 const links = [
   { naam: 'WhatsApp', href: `https://wa.me/?text=${t}%20${u}` },
   { naam: 'LinkedIn', href: `https://www.linkedin.com/sharing/share-offsite/?url=${u}` },
   { naam: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${u}` },
-  { naam: 'Mail', href: `mailto:?subject=${t}&body=${encodeURIComponent('Misschien handig voor de kascontrole:')}%0A%0A${u}` },
+  { naam: 'Mail', href: `mailto:?subject=${t}&body=${encodeURIComponent('Misschien handig voor onze vereniging:')}%0A%0A${u}` },
 ];
 ---
 
 <div class="deel">
-  <span>Stuur dit door aan je kascommissie of bestuur:</span>
+  <span>Stuur dit door aan {aan}:</span>
   {links.map((l) => (
     <a href={l.href} target={l.naam === 'Mail' ? undefined : '_blank'} rel={l.naam === 'Mail' ? undefined : 'noopener'}>{l.naam}</a>
   ))}
