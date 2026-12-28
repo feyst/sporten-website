@@ -42,8 +42,8 @@ beschreven in de overwegingen.
 ## Artikel 2 — Totstandkoming, akkoord en duur
 
 1. Deze overeenkomst komt tot stand doordat iemand namens de Vereniging akkoord geeft: bij
-   de registratie van de Vereniging, later in het beheerportaal, of per e-mail vanaf het
-   bestuursadres van de Vereniging. Welke functie diegene heeft, maakt niet uit. Wie akkoord
+   de registratie van de Vereniging, of per e-mail vanaf het bestuursadres van de
+   Vereniging. Welke functie diegene heeft, maakt niet uit. Wie akkoord
    geeft, verklaart dat hij dat namens de Vereniging mag doen. Een handtekening is niet
    nodig.
 2. Wil de Vereniging een ondertekend exemplaar voor haar eigen administratie, dan stuurt
@@ -92,23 +92,21 @@ categorieën betrokkenen staan in **bijlage 1**.
    artikel 5 van de gebruiksvoorwaarden. Daarvoor ziet LightMedia het gemelde bericht en de
    berichten eromheen in, ook in een besloten kanaal. Dat is geen rol binnen de Vereniging
    als bedoeld in lid 6.
-8. De Vereniging kan de Dienst koppelen aan een dienst van een ander, zoals haar bank, haar
-   sportbond, haar nieuwsbriefdienst of de AI-assistent van een gebruiker. Welke koppelingen
-   er zijn en welke gegevens daarbij worden uitgewisseld, staat in **bijlage 1**. Daarvoor
-   geldt het volgende:
-   - Een koppeling werkt pas nadat iemand die daar binnen de Vereniging de rechten voor
-     heeft, haar zelf heeft gelegd. Daarmee geeft de Vereniging LightMedia de instructie om
-     de gegevens voor die koppeling uit te wisselen.
+8. De Vereniging en haar gebruikers kunnen de Dienst koppelen aan een dienst van een ander,
+   zoals een bank, een sportbond, een nieuwsbriefdienst of een AI-assistent. Daarvoor geldt
+   het volgende:
+   - Een koppeling staat uit tot iemand die daar de rechten voor heeft, haar zelf aanzet.
+     Daarmee geeft de Vereniging LightMedia de instructie om de gegevens voor die koppeling
+     uit te wisselen.
    - De andere partij is geen subverwerker van LightMedia. Zij verwerkt de gegevens onder
      haar eigen verantwoordelijkheid of op grond van haar eigen afspraken met de Vereniging
      of de gebruiker.
-   - De Vereniging kan een koppeling op elk moment stoppen in het beheerportaal. Er worden
-     dan geen nieuwe gegevens meer uitgewisseld.
-   - Een AI-assistent koppelt een gebruiker met zijn eigen account bij een aanbieder die hij
-     zelf kiest. De assistent krijgt niet meer te zien dan die gebruiker zelf in het
-     beheerportaal mag zien. LightMedia laat rekeningnummers en e-mailadressen weg voor zover
-     zij die herkent. De Vereniging kan het koppelen van AI-assistenten voor al haar
-     gebruikers uitzetten.
+   - De Vereniging kan op elk moment stoppen dat haar gegevens via een koppeling worden
+     uitgewisseld.
+   - Welke koppelingen er zijn, met wie en om welke gegevens het gaat, staat in de lijst met
+     koppelingen op **[sporten.app/subverwerkers](https://sporten.app/subverwerkers)**.
+     LightMedia houdt die lijst actueel. Een nieuwe koppeling vraagt geen akkoord en geen
+     nieuwe versie van deze overeenkomst: zij doet niets totdat iemand haar aanzet.
 
 ## Artikel 5 — Geheimhouding
 
@@ -220,10 +218,8 @@ geheimhouding daarvan.
    lid 2 respectievelijk artikel 6 lid 2 en vragen geen nieuw akkoord.
 2. Wijzigingen in de artikelen 1 tot en met 14 of in bijlage 1 kondigt LightMedia ten
    minste 30 dagen voor de ingangsdatum aan bij het contactadres bedoeld in artikel 9 lid
-   4, of met een duidelijke melding in het beheerportaal, met vermelding van wat er verandert
-   en waarom. Maakt de Vereniging binnen die termijn geen bezwaar, dan geldt de nieuwe versie
-   vanaf de ingangsdatum. Geeft zij eerder akkoord, dan geldt de nieuwe versie vanaf dat
-   moment.
+   4, met vermelding van wat er verandert en waarom. Maakt de Vereniging binnen die termijn
+   geen bezwaar, dan geldt de nieuwe versie vanaf de ingangsdatum.
 3. Een wijziging die het beschermingsniveau voor betrokkenen verlaagt of de verplichtingen
    van de Vereniging verzwaart, geldt alleen met haar uitdrukkelijke instemming. Dat geldt
    niet voor een wijziging die rechtstreeks voortvloeit uit gewijzigde wet- of regelgeving,
@@ -281,14 +277,9 @@ gegevens vastlegt.
 | Inloggegevens: wachtwoord (uitsluitend gehasht), tweestapsverificatie, toegangssleutels (passkeys), sessies en tokens | Toegang en beveiliging |
 | IP-adres, apparaat- en versie-informatie, pushtokens | Beveiliging, foutdetectie, ondersteuning en het versturen van meldingen |
 
-**Koppelingen die de Vereniging zelf legt** (artikel 4 lid 8):
-
-| Koppeling | Met wie | Welke gegevens |
-|---|---|---|
-| Bankrekening | Igdrasil AB (Zweden) en Enable Banking Oy (Finland), die de rekening met toestemming van de rekeninghouder bij de bank uitlezen | Naar hen: naam en KvK-nummer van de Vereniging. Van hen: rekeningnummer, saldo en de af- en bijschrijvingen, met naam, rekeningnummer en omschrijving van de tegenpartij |
-| Sportbond | De bond waarbij de Vereniging is aangesloten | Naam, geslacht, geboortedatum, nationaliteit, adres, e-mailadres, telefoonnummer, bondsnummer, lidmaatschap en licentie, voor het vergelijken, aanmelden, wijzigen en afmelden van leden; en de facturen van de bond |
-| Nieuwsbrief | Laposta, met het eigen account van de Vereniging | E-mailadres en de gegevens die de Vereniging daarvoor kiest, zoals naam, lidsoort en groepen; en wie zich afmeldt |
-| AI-assistent | De aanbieder die de gebruiker zelf kiest, met zijn eigen account | Wat de assistent voor die gebruiker opvraagt: namen, bedragen, datums en omschrijvingen uit de financiële administratie. LightMedia legt vast wie welke assistent koppelde, sinds wanneer en wanneer die voor het laatst is gebruikt |
+**Koppelingen die de Vereniging of een gebruiker zelf aanzet** (artikel 4 lid 8) staan met de
+gegevens die zij uitwisselen in de lijst met koppelingen op
+[sporten.app/subverwerkers](https://sporten.app/subverwerkers).
 
 **Bijzondere en strafrechtelijke gegevens:** de Dienst is er niet op ingericht bijzondere
 categorieën persoonsgegevens te verwerken. Twee dingen kunnen daar toch onder vallen en
@@ -344,9 +335,6 @@ retentietermijn uit bijlage 2 (zie artikel 11 lid 3). Zie verder de privacyverkl
   buiten: velden die naar een persoon herleiden zijn in de programmacode als gevoelig
   gemarkeerd, ook in foutmeldingen. Is een logbestand vol, dan wordt het oudste deel vanzelf
   gewist.
-- Een koppeling met een AI-assistent heeft een eigen toegang, die alleen voor die koppeling en
-  voor één vereniging werkt. Bij elke vraag controleert de Dienst opnieuw de rechten van de
-  gebruiker.
 - Sessies en toegangstokens kunnen per lid worden ingetrokken; een wachtwoordwijziging
   beëindigt alle andere sessies en apparaten.
 - Systemen en afhankelijkheden worden actueel gehouden.
@@ -361,4 +349,4 @@ retentietermijn uit bijlage 2 (zie artikel 11 lid 3). Zie verder de privacyverkl
 |---|---|---|
 | 1 | 28 augustus 2026 | Eerste versie |
 | 2 | 26 november 2026 | Artikel 4 lid 7: instructie voor melden en ingrijpen in de clubchat. Bijlage 1: verwijderde chatberichten, blokkades en ingrijpen, met een bewaartermijn van zes maanden voor de inhoud van verwijderde berichten; chatgegevens blijven verder bewaard zolang de Vereniging de Dienst afneemt |
-| 3 | 29 december 2026 | Artikel 2: wie namens de Vereniging akkoord geeft, hoeft geen bestuurder te zijn. Artikel 4 lid 8 en bijlage 1: koppelingen die de Vereniging zelf legt (bank, sportbond, nieuwsbrief en AI-assistent), met de aanpassing van leden 2 en 5 die daarbij hoort. Artikel 7: geen wachttijd voor een onderdeel dat de Vereniging zelf aanzet. Artikel 11: wat als bewijs bewaard blijft. Artikel 12: een wijziging mag ook in het beheerportaal worden aangekondigd, en geldt eerder als de Vereniging eerder akkoord geeft. Bijlage 1: toegangssleutels, bijlagen van verwijderde chatberichten en het wissen van oud-leden. Bijlage 2: de tweede inlogstap is per rol te kiezen, wat er in logbestanden staat, en hoe een koppeling met een AI-assistent beveiligd is |
+| 3 | 29 december 2026 | Artikel 2: wie namens de Vereniging akkoord geeft, hoeft geen bestuurder te zijn. Artikel 4 lid 8: koppelingen die de Vereniging of een gebruiker zelf aanzet, met een eigen lijst op sporten.app/subverwerkers, en de aanpassing van leden 2 en 5 die daarbij hoort. Artikel 7: geen wachttijd voor een onderdeel dat de Vereniging zelf aanzet. Artikel 11: wat als bewijs bewaard blijft. Bijlage 1: toegangssleutels, bijlagen van verwijderde chatberichten en het wissen van oud-leden. Bijlage 2: de tweede inlogstap is per rol te kiezen, en wat er in logbestanden staat |

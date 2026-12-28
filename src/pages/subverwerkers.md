@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/Juridisch.astro
 titel: Subverwerkers | Sporten.app
-beschrijving: De actuele lijst met subverwerkers van Sporten.app — welke partijen wij inschakelen, welke gegevens zij zien, waar zij verwerken en met welke waarborg.
+beschrijving: De actuele lijst met subverwerkers van Sporten.app — welke partijen wij inschakelen, welke gegevens zij zien en waar zij verwerken, en de koppelingen die u zelf kunt aanzetten.
 versie: '2'
 datum: 29 december 2026
 ---
@@ -10,8 +10,8 @@ datum: 29 december 2026
 
 De partijen die wij inschakelen bij het leveren van Sporten.app. Deze lijst hoort bij de
 [verwerkersovereenkomst](https://sporten.app/verwerkersovereenkomst) en maakt daar op
-grond van artikel 7 deel van uit. Wijzigt de lijst, dan brengen wij een nieuwe versie uit
-en melden wij dat vooraf.
+grond van artikel 7 deel van uit. Komt er een subverwerker bij of
+wijzigt er een, dan brengen wij een nieuwe versie uit en melden wij dat vooraf.
 
 <p class="download"><a href="/documenten/subverwerkers.pdf" download>Download als pdf</a></p>
 
@@ -26,13 +26,18 @@ en melden wij dat vooraf.
 | Contabo GmbH | Uitwijk: het draaien van de applicatie, de database en de bestandsopslag wanneer onze eigen apparatuur uitvalt | Alle gegevens die de Dienst verwerkt | Duitsland — geen doorgifte buiten de EER |
 | Pingen AG | Facturen en herinneringen per post versturen, voor leden die u niet per e-mail bereikt | Naam en adres van de ontvanger en de inhoud van de brief | Zwitserland, drukwerk in Nederland — adequaatheidsbesluit van de Europese Commissie voor Zwitserland |
 
-## Koppelingen die een vereniging zelf legt
+## Koppelingen die u zelf aanzet
 
-Een vereniging kan Sporten.app koppelen aan een dienst van een ander: haar bankrekening (via
-Igdrasil en Enable Banking), haar sportbond, haar eigen account bij Laposta, of de AI-assistent
-van een gebruiker. Zo'n koppeling staat uit tot iemand van de vereniging haar zelf legt. Deze
-partijen zijn geen subverwerkers van ons. Welke gegevens er worden uitgewisseld, staat in
-bijlage 1 van de [verwerkersovereenkomst](https://sporten.app/verwerkersovereenkomst).
+Sporten.app werkt ook samen met diensten van anderen. Zo'n koppeling staat uit tot iemand van
+uw vereniging haar zelf aanzet; doet niemand dat, dan gaat er niets naar deze partijen. Zij zijn
+geen subverwerkers van ons: voor wat zij met de gegevens doen, gelden hun eigen voorwaarden.
+Komt er een koppeling bij, dan zetten wij haar in deze lijst; daar is geen akkoord voor nodig.
+
+| Koppeling | Met wie | Welke gegevens |
+|---|---|---|
+| Bankrekening | Igdrasil AB (Zweden) en Enable Banking Oy (Finland), die de rekening met toestemming van de rekeninghouder bij de bank uitlezen | Naar hen: naam en KvK-nummer van de vereniging. Van hen: rekeningnummer, saldo en de af- en bijschrijvingen, met naam, rekeningnummer en omschrijving van de tegenpartij |
+| Sportbond | De bond waarbij de vereniging is aangesloten | Naam, geslacht, geboortedatum, nationaliteit, adres, e-mailadres, telefoonnummer, bondsnummer, lidmaatschap en licentie, voor het vergelijken, aanmelden, wijzigen en afmelden van leden; en de facturen van de bond |
+| Nieuwsbrief | Laposta, met het eigen account van de vereniging | E-mailadres en de gegevens die de vereniging daarvoor kiest, zoals naam, lidsoort en groepen; en wie zich afmeldt |
 
 ## Wat wij zelf doen
 
@@ -46,4 +51,4 @@ lijst staat.
 | Versie | Datum | Wijziging |
 |---|---|---|
 | 1 | 28 augustus 2026 | Eerste versie |
-| 2 | 29 december 2026 | Geen nieuwe subverwerkers. Toegevoegd: uitleg over koppelingen die een vereniging zelf legt |
+| 2 | 29 december 2026 | Geen nieuwe subverwerkers. Toegevoegd: de lijst met koppelingen die u zelf aanzet |

@@ -149,10 +149,10 @@ ze met uw vereniging, met de partijen op de subverwerkerslijst voor zover zij di
 hebben om hun taak uit te voeren, en verder alleen wanneer de wet ons daartoe verplicht. In
 dat laatste geval informeren wij de vereniging vooraf, tenzij dat wettelijk niet mag.
 
-Uw vereniging kan Sporten.app ook zelf koppelen aan een andere dienst: haar bankrekening, haar
-sportbond, haar nieuwsbriefdienst of de AI-assistent van bijvoorbeeld de penningmeester. Dan
-gaan er in opdracht van uw vereniging gegevens heen en weer. Welke dat zijn, staat in bijlage 1
-van de [verwerkersovereenkomst](https://sporten.app/verwerkersovereenkomst).
+Uw vereniging kan Sporten.app ook zelf koppelen aan een andere dienst, zoals haar bankrekening,
+haar sportbond of haar nieuwsbriefdienst. Dan gaan er in opdracht van uw vereniging gegevens heen
+en weer. Welke koppelingen er zijn en om welke gegevens het gaat, staat in de
+[lijst met koppelingen](https://sporten.app/subverwerkers).
 
 ## Hoe lang wij bewaren
 
