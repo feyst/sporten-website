@@ -1,0 +1,136 @@
+---
+import Artikel from '../../layouts/Artikel.astro';
+import WhatsAppLink from '../../components/WhatsAppLink.astro';
+import DeelLinks from '../../components/DeelLinks.astro';
+
+const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+
+const vragen = [
+  {
+    v: 'Kan een lid zelf opzeggen bij de NTB?',
+    a: 'Nee, niet als iemand via de vereniging lid is. Alleen de vereniging kan dat lidmaatschap opzeggen, in mijntriathlonNL.',
+  },
+  {
+    v: 'Betaalt iemand die lid is van twee triathlonverenigingen dubbel?',
+    a: 'Nee, niet aan de bond. Het lid kiest één vereniging als primair lidmaatschap en alleen daarvoor betaal je de contributie van de NTB. Het tweede lidmaatschap is bij de bond gratis.',
+  },
+  {
+    v: 'Moeten we ook licenties opzeggen?',
+    a: 'Nee. Een licentie eindigt altijd op 31 december. Een lid vraagt zelf een nieuwe aan, en dat kan vanaf 1 december.',
+  },
+];
+const bronnen = [
+  { naam: 'NTB: verenigingslidmaatschap', url: 'https://www.triathlonbond.nl/kenniscentrum/verenigingen/verenigingslidmaatschap/' },
+  { naam: 'NTB: contributietarieven 2027', url: 'https://www.triathlonbond.nl/wp-content/uploads/contributietarieven.pdf' },
+  { naam: 'NTB: afmelden van verenigingsleden', url: 'https://kennisbank.triathlonbond.nl/article/44-afmelden-verenigingsleden' },
+  { naam: 'NTB: veelgestelde vragen over lidmaatschap en licentie', url: 'https://www.triathlonbond.nl/leden/veel-gestelde-vragen-lidmaatschap/' },
+  { naam: 'NTB: korting voor nieuwe leden vanaf 1 september', url: 'https://www.triathlonbond.nl/over-ntb/nieuws/vanaf-1-september-korting-voor-nieuwe-leden-2/' },
+];
+---
+
+<Artikel slug="triathlonvereniging-en-ntb" vragen={vragen} bronnen={bronnen} leesOok={['contributie-innen', 'automatische-incasso']}>
+  <Fragment slot="inleiding">
+    <p>
+      Een lidmaatschap bij de Nederlandse Triathlon Bond (NTB) loopt per kalenderjaar en verlengt vanzelf. Meld je een
+      gestopt lid niet uiterlijk 15 december af, dan betaalt je vereniging nog een jaar contributie aan de bond.
+    </p>
+  </Fragment>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Het jaar van de secretaris</h2>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Wanneer</th><th>Wat er speelt</th></tr></thead>
+          <tbody>
+            <tr><td>Januari</td><td>De NTB stuurt de vereniging één factuur, met het aansluitgeld en de contributie voor alle leden.</td></tr>
+            <tr><td>Het hele jaar</td><td>Nieuwe leden aanmelden met hun NTB ID.</td></tr>
+            <tr><td>Vanaf 1 september</td><td>Voor een nieuw lid betaal je minder contributie voor de rest van het jaar. In 2026 was dat de helft.</td></tr>
+            <tr><td>November</td><td>Vraag wie er stopt en leg jullie ledenlijst naast die van de bond.</td></tr>
+            <tr class="nadruk"><td>Uiterlijk 15 december</td><td>Gestopte leden afmelden in mijntriathlonNL.</td></tr>
+            <tr><td>31 december</td><td>Alle licenties lopen af.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Een nieuw lid aanmelden</h2>
+      <ol class="opsom">
+        <li>Het nieuwe lid maakt gratis een account op mijntriathlonNL en krijgt daar een NTB ID.</li>
+        <li>Het lid geeft dat NTB ID aan de vereniging. Vraag er meteen om in je aanmeldformulier of je welkomstmail.</li>
+        <li>De vereniging voegt het lid met het NTB ID toe in mijntriathlonNL.</li>
+        <li>Wil het lid wedstrijden doen, dan vraagt het zelf een licentie aan.</li>
+      </ol>
+      <h3>Eerst kijken of het bevalt</h3>
+      <p>
+        Je kunt iemand ook als proeflid aanmelden. Dat is gratis, duurt maximaal 10 weken en stopt vanzelf. Een proeflid
+        valt wel onder de verzekering van de bond, maar kan geen wedstrijdlicentie aanvragen.
+      </p>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Wat kost een lid bij de NTB in 2027?</h2>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Lid via de vereniging</th><th class="getal">Zonder licentie</th><th class="getal">Met licentie</th></tr></thead>
+          <tbody>
+            <tr><td>24 jaar en ouder</td><td class="getal">€&nbsp;56,75</td><td class="getal">€&nbsp;97,50</td></tr>
+            <tr><td>20 tot en met 23 jaar</td><td class="getal">€&nbsp;40,75</td><td class="getal">€&nbsp;81,50</td></tr>
+            <tr><td>Tot en met 19 jaar</td><td class="getal">€&nbsp;40,75</td><td class="getal">€&nbsp;40,75</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Het geboortejaar bepaalt in welke groep iemand valt. De vereniging betaalt het bedrag zonder licentie. Het
+        verschil met de laatste kolom betaalt het lid zelf, bij het aanvragen van de licentie. Daarnaast betaalt de
+        vereniging €&nbsp;166,25 aansluitgeld per jaar. Voor studentenverenigingen gelden eigen tarieven.
+      </p>
+      <div class="aandacht">
+        <h3>Rekenvoorbeeld</h3>
+        <p>
+          Een vereniging met 40 leden van 24 jaar en ouder en 15 jongere leden betaalt in januari 2027
+          40 × €&nbsp;56,75 + 15 × €&nbsp;40,75 + €&nbsp;166,25. Dat is €&nbsp;3.047,50. Drie volwassen leden die je vergat af te melden,
+          kosten daar bovenop €&nbsp;170,25.
+        </p>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Zo haal je 15 december</h2>
+      <ul class="opsom">
+        <li>Laat leden bij de vereniging opzeggen vóór 1 december. Kijk of dat past bij de opzegtermijn in jullie statuten.</li>
+        <li>Stuur begin november een mail: wie stopt er, en tot wanneer kun je het laten weten?</li>
+        <li>Vergelijk jullie ledenlijst met die van de bond. Let ook op leden die eerder in het jaar zijn gestopt.</li>
+        <li>Meld de gestopte leden in één keer af, en controleer daarna of ze echt van de lijst zijn.</li>
+        <li>Leg vast wie het doet als de secretaris op vakantie of ziek is.</li>
+      </ul>
+      <p>
+        Een lid dat via de vereniging lid is van de bond, kan zelf niet opzeggen. Dat weten leden vaak niet. Zet het
+        daarom in je mail.
+      </p>
+      <DeelLinks url="https://sporten.app/kennisbank/triathlonvereniging-en-ntb/" tekst="Leden van je triathlonvereniging aan- en afmelden bij de NTB" aan="je secretaris" />
+    </div></div>
+  </section>
+
+  <section slot="afsluiting">
+    <div class="container">
+      <h2>Gekoppeld met de NTB</h2>
+      <p class="sectie-intro">
+        Sporten.app vergelijkt elke nacht je ledenlijst met die van de bond en zet de verschillen klaar als taak. Vanaf 1
+        november tellen we af naar 15 december.
+      </p>
+      <div class="cta-rij">
+        <a class="knop" href={`${basis}voor/triathlonverenigingen/`}>Bekijk Sporten.app voor triathlonverenigingen</a>
+        <a class="knop rand" href="mailto:info@sporten.app?subject=Videobellen%20over%20onze%20triathlonvereniging">Plan een gesprek</a>
+        <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
+      </div>
+    </div>
+  </section>
+</Artikel>

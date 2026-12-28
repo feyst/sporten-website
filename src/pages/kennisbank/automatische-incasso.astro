@@ -1,0 +1,145 @@
+---
+import Artikel from '../../layouts/Artikel.astro';
+import WhatsAppLink from '../../components/WhatsAppLink.astro';
+import DeelLinks from '../../components/DeelLinks.astro';
+
+const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+
+const vragen = [
+  {
+    v: 'Kan een lid de incasso terugdraaien?',
+    a: 'Ja. Tot 8 weken na de afschrijving boekt een lid het bedrag zelf terug via de eigen bank, zonder reden te geven. Het lid moet de contributie daarna nog steeds betalen.',
+  },
+  {
+    v: 'Moeten leden opnieuw machtigen als we van bank wisselen?',
+    a: 'Je houdt je incassant-ID als je overstapt. Je oude bank geeft je een certificaat dat je bij de nieuwe bank inlevert. Vraag bij de nieuwe bank na of je verder nog iets moet regelen.',
+  },
+  {
+    v: 'Mogen we een lid verplichten om te machtigen?',
+    a: 'Kijk in jullie statuten en huishoudelijk reglement wat daarover is afgesproken. In de praktijk werkt het goed om incasso de standaard te maken en een andere manier van betalen open te houden.',
+  },
+];
+const bronnen = [
+  { naam: 'Betaalvereniging Nederland: stappenplan voor de standaard Europese incasso', url: 'https://www.betaalvereniging.nl/wp-content/uploads/2026/03/Stappenplan-Starten-met-standaard-Europese-incasso.pdf' },
+  { naam: 'Betaalvereniging Nederland: informatie over incasso voor consumenten', url: 'https://www.betaalvereniging.nl/wp-content/uploads/2025/09/Consumentenbeschermende-maatregelen-incasso-informatie-voor-consumenten.pdf' },
+  { naam: 'ABN AMRO: tijdlijn van een SEPA-incasso', url: 'https://www.abnamro.nl/nl/zakelijk/producten/betalen/sepa/incasso/tijdslijn.html' },
+];
+---
+
+<Artikel slug="automatische-incasso" vragen={vragen} bronnen={bronnen} leesOok={['contributie-innen', 'kascommissie']}>
+  <Fragment slot="inleiding">
+    <p>
+      Met automatische incasso schrijf je de contributie zelf af bij je leden, op de dag die jij kiest. Je hebt er drie
+      dingen voor nodig: een incassocontract met je bank, een incassant-ID en van elk lid een machtiging.
+    </p>
+  </Fragment>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>1. Regel het contract met je bank</h2>
+      <p>
+        Vraag bij de bank van je vereniging een contract aan voor de standaard Europese incasso, ook wel SEPA-incasso
+        genoemd. Bij dat eerste contract krijg je een incassant-ID. Dat is het nummer waaraan banken en leden zien wie er
+        incasseert.
+      </p>
+      <p>Vraag de bank meteen naar deze punten, want die verschillen:</p>
+      <ul class="opsom">
+        <li>Wat kost het contract, en wat kost een incasso of een terugboeking?</li>
+        <li>Is er een maximum aan het bedrag dat je per keer mag incasseren?</li>
+        <li>Hoelang duurt de aanvraag, en wie van het bestuur moet er tekenen?</li>
+        <li>Hoe lever je het incassobestand aan, en hoeveel dagen van tevoren?</li>
+      </ul>
+      <p>Begin ruim voor het nieuwe seizoen. Zonder contract kun je niet incasseren.</p>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>2. Vraag je leden om een machtiging</h2>
+      <p>
+        Voor contributie gebruik je een doorlopende machtiging. Een lid geeft die één keer, en daarna mag je elk jaar
+        incasseren. Op een papieren machtiging staat in elk geval:
+      </p>
+      <ul class="opsom">
+        <li>Het woord SEPA, en dat het om een doorlopende machtiging gaat.</li>
+        <li>De naam en het adres van je vereniging, en je incassant-ID.</li>
+        <li>Het kenmerk van de machtiging. Dat kies je zelf en is voor elk lid anders, bijvoorbeeld het lidnummer.</li>
+        <li>De tekst waarmee het lid toestemming geeft.</li>
+        <li>Dat het lid een afschrijving binnen 8 weken kan laten terugboeken.</li>
+        <li>De naam en het IBAN van degene die betaalt, de plaats, de datum en de handtekening.</li>
+      </ul>
+      <p>
+        De Betaalvereniging heeft voorbeeldformulieren. Maak je zelf een formulier, laat het dan eerst door je bank
+        controleren. Is het lid minderjarig, dan tekent de ouder van wie de rekening is.
+      </p>
+      <div class="aandacht">
+        <p>
+          <b>Bewaar elke machtiging.</b> Ook nadat een lid is gestopt, tot minstens 14 maanden na de laatste incasso. Zegt
+          iemand dat er geen machtiging was, dan vraagt de bank je om hem te laten zien.
+        </p>
+      </div>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>3. Kondig de incasso aan</h2>
+      <p>
+        Je leden moeten vooraf weten welk bedrag je afschrijft en wanneer. Dat doe je 14 dagen van tevoren, tenzij je
+        een andere termijn hebt afgesproken. De contributiefactuur is daar geschikt voor, als de incassodatum erop staat.
+      </p>
+      <h3>Alle termijnen op een rij</h3>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Wanneer</th><th>Wat er gebeurt</th></tr></thead>
+          <tbody>
+            <tr><td>14 dagen van tevoren</td><td>Je laat het lid weten welk bedrag je wanneer afschrijft.</td></tr>
+            <tr><td>Een of meer werkdagen van tevoren</td><td>Je levert het incassobestand aan. Hoeveel dagen precies, hoor je van je bank.</td></tr>
+            <tr class="nadruk"><td>De incassodatum</td><td>Het bedrag gaat van de rekening van het lid.</td></tr>
+            <tr><td>Tot 8 weken erna</td><td>Het lid kan het bedrag laten terugboeken, zonder reden.</td></tr>
+            <tr><td>Tot 13 maanden erna</td><td>Het lid kan bij de bank melden dat er geen geldige machtiging was. Krijgt het lid gelijk, dan betaal je het bedrag terug.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Kies een datum waarop de meeste mensen net salaris hebben gehad, bijvoorbeeld rond de 25e of het begin van de
+        maand. Dan mislukken er minder incasso's.
+      </p>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>4. Verwerk wat niet gelukt is</h2>
+      <p>
+        Er mislukken altijd een paar incasso's: er staat te weinig op de rekening, het rekeningnummer is veranderd of
+        iemand boekt terug. Houd daar rekening mee en geef het geld nog niet meteen helemaal uit.
+      </p>
+      <ul class="opsom">
+        <li>Zet de contributie van dat lid weer op openstaand.</li>
+        <li>Vraag eerst wat er aan de hand is, voordat je opnieuw incasseert.</li>
+        <li>Klopt het rekeningnummer niet meer, vraag dan om een nieuwe machtiging of laat het lid overschrijven.</li>
+        <li>Wil iemand niet meer dat je incasseert, zet de machtiging dan direct op ingetrokken en bewaar hem.</li>
+      </ul>
+      <p>
+        Hoe je daarna herinnert, lees je bij <a href={`${basis}kennisbank/contributie-innen/`}>contributie innen</a>.
+      </p>
+      <DeelLinks url="https://sporten.app/kennisbank/automatische-incasso/" tekst="Automatische incasso voor je vereniging regelen" aan="je penningmeester" />
+    </div></div>
+  </section>
+
+  <section slot="afsluiting">
+    <div class="container">
+      <h2>Machtigingen en incassobestand in Sporten.app</h2>
+      <p class="sectie-intro">
+        Leden machtigen je in de app, Sporten.app maakt het incassobestand en ziet in je bankafschrift wat er is
+        teruggeboekt. Het contract met de bank regel je zelf.
+      </p>
+      <div class="cta-rij">
+        <a class="knop" href={`${basis}functies/contributie/`}>Bekijk contributie en incasso</a>
+        <a class="knop rand" href="mailto:info@sporten.app?subject=Videobellen%20over%20contributie%20en%20incasso">Plan een gesprek</a>
+        <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
+      </div>
+    </div>
+  </section>
+</Artikel>

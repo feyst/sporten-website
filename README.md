@@ -19,6 +19,22 @@ npm run preview # de gebouwde site lokaal bekijken
 - Deploy: elke push op `main` bouwt de site en synct `dist/` via FTPS naar
   productie (`.github/workflows/main.yml`). Feature-branches deployen niet.
 
+#### Kennisbank
+
+Een artikel is een regel in `src/data/kennisbank.ts` (titel, beschrijving, datums) plus een
+bestand `src/pages/kennisbank/<slug>.astro` met de tekst in `src/layouts/Artikel.astro`. Het
+overzicht, het kruimelpad en de gestructureerde gegevens volgen daaruit. Een deelafbeelding
+krijgt het via `design/og/paginas.json`. Wijzig je de tekst, zet dan `gewijzigd` op vandaag.
+De bedragen in `vrijwilligersvergoeding` en `triathlonvereniging-en-ntb` veranderen elk jaar:
+controleer ze in december bij de Belastingdienst en de NTB. De twee Word-bestanden bij de
+kascommissie komen uit `design/kascommissie/maak-word.py`.
+
+#### Zoekmachines
+
+Na elke deploy meldt `bin/indexnow.mjs` de gewijzigde pagina's bij IndexNow (Bing en andere;
+Google doet niet mee en leest de sitemap). De sleutel is `public/<32 tekens>.txt` en is niet
+geheim. Bekijken wat er gemeld zou worden: `node bin/indexnow.mjs <vorige-commit> --droog`.
+
 #### Juridische pagina's
 
 De vier juridische pagina's — `verwerkersovereenkomst.md`, `subverwerkers.md`,

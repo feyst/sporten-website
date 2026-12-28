@@ -1,0 +1,163 @@
+---
+import Artikel from '../../layouts/Artikel.astro';
+import WhatsAppLink from '../../components/WhatsAppLink.astro';
+import DeelLinks from '../../components/DeelLinks.astro';
+
+const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+
+const vragen = [
+  {
+    v: 'Moet een lid dat halverwege het jaar opzegt de hele contributie betalen?',
+    a: 'Volgens de wet blijft de contributie voor het hele boekjaar verschuldigd, tenzij in jullie statuten iets anders staat. Kijk dus eerst in de statuten.',
+  },
+  {
+    v: 'Wat is de opzegtermijn voor een lid?',
+    a: 'Staat er niets in de statuten, dan zegt een lid op tegen het einde van het boekjaar, met een opzegtermijn van vier weken. In de statuten kan een andere termijn staan.',
+  },
+  {
+    v: 'Mag de contributie tussentijds omhoog?',
+    a: 'Wie de contributie vaststelt, staat in jullie statuten. Meestal is dat de algemene ledenvergadering. Een lid kan bij een verhoging soms direct opzeggen, tenzij de statuten dat uitsluiten.',
+  },
+];
+const bronnen = [
+  { naam: 'NOC*NSF: opzegtermijn bij een sportvereniging', url: 'https://www.nocnsf.nl/handboek-wet-en-regelgeving/4-opzegtermijn' },
+  { naam: 'ACM: handleiding over de regels voor incassokosten (2017)', url: 'https://www.acm.nl/sites/default/files/documents/2017-10/handleiding-voor-schuldhulpverleners-2017-10-17.pdf' },
+];
+---
+
+<Artikel slug="contributie-innen" vragen={vragen} bronnen={bronnen} leesOok={['automatische-incasso', 'kascommissie', 'vrijwilligersvergoeding']}>
+  <Fragment slot="inleiding">
+    <p>
+      Contributie innen begint niet bij de factuur. Klopt je ledenlijst en weet iedereen wat er is afgesproken, dan
+      hoef je achteraf veel minder na te bellen. In zes stappen van het besluit tot de laatste betaling.
+    </p>
+  </Fragment>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>1. Stel het bedrag op tijd vast</h2>
+      <p>
+        Meestal stelt de algemene ledenvergadering de contributie vast, op voorstel van het bestuur. Zoek in de statuten
+        op hoe dat bij jullie zit. Reken voor het voorstel uit wat er binnen moet komen: de begroting, min sponsoring en
+        andere inkomsten, gedeeld door het aantal leden dat betaalt.
+      </p>
+      <p>
+        Vergeet de afdracht aan de sportbond niet. Die betaal je per lid en verandert vaak elk jaar. Zet hem apart in het
+        voorstel, dan zien leden welk deel naar de bond gaat.
+      </p>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>2. Maak afspraken over de uitzonderingen</h2>
+      <p>De meeste vragen gaan niet over het bedrag, maar over de uitzondering. Leg daarom vast:</p>
+      <ul class="opsom">
+        <li>Wat betaalt iemand die halverwege het seizoen lid wordt?</li>
+        <li>Tot wanneer kun je opzeggen, en hoe?</li>
+        <li>Is er korting voor een gezin, voor studenten of voor wie alleen traint?</li>
+        <li>Kan iemand in termijnen betalen?</li>
+        <li>Wat doen we als iemand het niet kan betalen?</li>
+      </ul>
+      <p>
+        Voor dat laatste bestaan regelingen. Voor kinderen uit gezinnen met weinig geld kun je de ouders wijzen op
+        het Jeugdfonds Sport &amp; Cultuur, en veel gemeenten hebben ook iets voor volwassenen.
+      </p>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>3. Loop de ledenlijst na</h2>
+      <p>Doe dit vlak voordat je de facturen maakt. Elke fout in de lijst komt anders terug als vraag of als factuur die niet klopt.</p>
+      <ul class="opsom">
+        <li>Zijn alle opzeggingen verwerkt?</li>
+        <li>Staan de nieuwe leden erin, met de juiste lidsoort?</li>
+        <li>Kloppen de geboortedatums, als de contributie van de leeftijd afhangt?</li>
+        <li>Heeft iedereen een e-mailadres dat werkt? Bij jeugdleden is dat het adres van een ouder.</li>
+      </ul>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>4. Kies hoe leden betalen</h2>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Manier</th><th>Handig als</th><th>Let op</th></tr></thead>
+          <tbody>
+            <tr><td class="nadruk">Overschrijven na een factuur</td><td>Je een kleine vereniging bent, of net begint.</td><td>Leden betalen op verschillende momenten. Je moet zelf bijhouden wie nog moet.</td></tr>
+            <tr><td class="nadruk">Automatische incasso</td><td>Je elk jaar bij dezelfde leden int.</td><td>Je hebt een contract met je bank en een machtiging per lid nodig.</td></tr>
+            <tr><td class="nadruk">Een betaalverzoek sturen</td><td>Het om een klein, eenmalig bedrag gaat.</td><td>Je ziet niet altijd voor welk lid een ouder betaalt. Zet dat in de omschrijving.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Je kunt ze ook naast elkaar gebruiken: incasso voor wie dat wil, en een factuur voor de rest. Lees hoe je
+        <a href={`${basis}kennisbank/automatische-incasso/`}>automatische incasso voor je vereniging regelt</a>.
+      </p>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>5. Stuur een duidelijke factuur</h2>
+      <p>Een lid moet in één oogopslag zien wat het is en wat er moet gebeuren. Zet er dit op:</p>
+      <ul class="opsom">
+        <li>De naam van het lid, en niet alleen die van de ouder die betaalt.</li>
+        <li>De periode waarvoor de contributie geldt.</li>
+        <li>Het bedrag, met de bondsafdracht of korting op een eigen regel.</li>
+        <li>De datum waarop het betaald moet zijn, of de datum waarop je incasseert.</li>
+        <li>Een factuurnummer dat het lid in de omschrijving zet. Zo vind je de betaling terug op je bankafschrift.</li>
+        <li>Bij wie je terechtkunt met vragen.</li>
+      </ul>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>6. Herinner op vaste momenten</h2>
+      <p>
+        Wie niet betaalt, is het meestal gewoon vergeten. Spreek een vast schema af, dan hoef je er niet over na te
+        denken en behandel je iedereen gelijk. Bijvoorbeeld zo:
+      </p>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Wanneer</th><th>Wat je doet</th></tr></thead>
+          <tbody>
+            <tr><td>Een week na de vervaldatum</td><td>Een vriendelijke herinnering per mail, met de factuur erbij.</td></tr>
+            <tr><td>Drie weken na de vervaldatum</td><td>Een tweede herinnering. Vraag of er iets aan de hand is en bied aan om in termijnen te betalen.</td></tr>
+            <tr><td>Vijf weken na de vervaldatum</td><td>Bel het lid, of bij een jeugdlid de ouder.</td></tr>
+            <tr><td>Daarna</td><td>Een laatste aanmaning per brief of mail.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Mag je incassokosten rekenen?</h3>
+      <p>
+        Niet zomaar. Volg de regels die voor consumenten gelden: je stuurt eerst een aanmaning waarin staat dat het lid
+        na ontvangst nog minstens 14 dagen heeft om zonder extra kosten te betalen. Daarin noem je ook hoeveel de
+        kosten daarna zijn. Over de eerste €&nbsp;2.500 is dat maximaal 15%, met een minimum van €&nbsp;40.
+      </p>
+      <p>
+        Bedenk of je dat wilt. Een lid dat je op de club tegenkomt, los je vaak beter op met een gesprek. In jullie
+        statuten staat wat het bestuur mag doen als iemand echt niet betaalt, zoals het lidmaatschap opzeggen.
+      </p>
+      <DeelLinks url="https://sporten.app/kennisbank/contributie-innen/" tekst="Contributie innen: zo pak je het aan" aan="je penningmeester" />
+    </div></div>
+  </section>
+
+  <section slot="afsluiting">
+    <div class="container">
+      <h2>Zo gaat het in Sporten.app</h2>
+      <p class="sectie-intro">
+        Je facturen gaan per mail naar je leden, je ziet welke nog openstaan en leden machtigen je in de app voor
+        automatische incasso.
+      </p>
+      <div class="cta-rij">
+        <a class="knop" href={`${basis}functies/contributie/`}>Bekijk contributie en incasso</a>
+        <a class="knop rand" href={`${basis}prijzen/`}>Bekijk de prijzen</a>
+        <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
+      </div>
+    </div>
+  </section>
+</Artikel>
