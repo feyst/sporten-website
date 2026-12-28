@@ -31,7 +31,8 @@ wijzigt er een, dan brengen wij een nieuwe versie uit en melden wij dat vooraf.
 Sporten.app werkt ook samen met diensten van anderen. Zo'n koppeling staat uit tot iemand van
 uw vereniging haar zelf aanzet; doet niemand dat, dan gaat er niets naar deze partijen. Zij zijn
 geen subverwerkers van ons: voor wat zij met de gegevens doen, gelden hun eigen voorwaarden.
-Komt er een koppeling bij, dan zetten wij haar in deze lijst; daar is geen akkoord voor nodig.
+Komt er een koppeling bij, dan zetten wij haar in deze lijst. Daar is geen akkoord voor nodig, en
+de versie hierboven gaat alleen over de subverwerkers.
 
 | Koppeling | Met wie | Welke gegevens |
 |---|---|---|

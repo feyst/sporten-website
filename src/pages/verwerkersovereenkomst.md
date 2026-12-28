@@ -93,8 +93,7 @@ categorieën betrokkenen staan in **bijlage 1**.
    berichten eromheen in, ook in een besloten kanaal. Dat is geen rol binnen de Vereniging
    als bedoeld in lid 6.
 8. De Vereniging en haar gebruikers kunnen de Dienst koppelen aan een dienst van een ander,
-   zoals een bank, een sportbond, een nieuwsbriefdienst of een AI-assistent. Daarvoor geldt
-   het volgende:
+   zoals een bank, een sportbond of een nieuwsbriefdienst. Daarvoor geldt het volgende:
    - Een koppeling staat uit tot iemand die daar de rechten voor heeft, haar zelf aanzet.
      Daarmee geeft de Vereniging LightMedia de instructie om de gegevens voor die koppeling
      uit te wisselen.

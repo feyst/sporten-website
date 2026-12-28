@@ -146,12 +146,13 @@ voor hun eigen doeleinden; daar zijn zij zelf verantwoordelijk voor.
 
 Wij verkopen uw gegevens niet en geven ze niet door voor doeleinden van anderen. Wij delen
 ze met uw vereniging, met de partijen op de subverwerkerslijst voor zover zij die nodig
-hebben om hun taak uit te voeren, en verder alleen wanneer de wet ons daartoe verplicht. In
-dat laatste geval informeren wij de vereniging vooraf, tenzij dat wettelijk niet mag.
+hebben om hun taak uit te voeren, met een dienst die uw vereniging zelf koppelt, en verder
+alleen wanneer de wet ons daartoe verplicht. In dat laatste geval informeren wij de
+vereniging vooraf, tenzij dat wettelijk niet mag.
 
-Uw vereniging kan Sporten.app ook zelf koppelen aan een andere dienst, zoals haar bankrekening,
-haar sportbond of haar nieuwsbriefdienst. Dan gaan er in opdracht van uw vereniging gegevens heen
-en weer. Welke koppelingen er zijn en om welke gegevens het gaat, staat in de
+Uw vereniging kan Sporten.app bijvoorbeeld koppelen aan haar bankrekening, haar sportbond of
+haar nieuwsbriefdienst. Dan gaan er in opdracht van uw vereniging gegevens heen en weer. Welke
+koppelingen er zijn en om welke gegevens het gaat, staat in de
 [lijst met koppelingen](https://sporten.app/subverwerkers).
 
 ## Hoe lang wij bewaren
