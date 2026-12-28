@@ -218,6 +218,11 @@ footer a:hover{color:var(--tekst)}
   linear-gradient(45deg,transparent 44%,var(--dim) 44%,var(--dim) 56%,transparent 56%),
   linear-gradient(-45deg,transparent 44%,var(--dim) 44%,var(--dim) 56%,transparent 56%);transform:none}
 
+/* stappen waarvan de volgorde telt: cijfers in plaats van vinkjes */
+.opsom.cijfers{counter-reset:stap}
+.opsom.cijfers li{counter-increment:stap}
+.opsom.cijfers li::before{content:counter(stap) ".";top:0;width:auto;height:auto;border:0;transform:none;color:var(--rood);font-weight:700}
+
 /* uitgelicht kader — nuance, waarschuwing, kanttekening */
 .aandacht{border:1px solid var(--rand);border-left:3px solid var(--rood);background:var(--kaart);border-radius:10px;padding:18px 20px;margin:24px 0}
 .aandacht p{color:var(--dim);font-size:15px}

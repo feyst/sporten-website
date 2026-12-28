@@ -4,8 +4,9 @@
 //     node bin/indexnow.mjs [vorige-commit] [--droog]
 //
 // Leest dist/sitemap.xml, dus eerst bouwen. Met een vorige commit gaan alleen de pagina's mee
-// waarvan het bestand sindsdien is gewijzigd. Is er iets gewijzigd dat op elke pagina staat
+// waarvan het bestand sindsdien is gewijzigd (volledige hash; `git rev-parse HEAD~1`). Is er iets gewijzigd dat op elke pagina staat
 // (layout, component, data, stijl), of is de vorige commit onbekend, dan gaan ze allemaal.
+// De lijst met artikelen raakt alleen de kennisbank. Verwijderde pagina's gaan niet mee.
 //
 // De sleutel is niet geheim: hij staat als public/<sleutel>.txt op de site en bewijst alleen
 // dat wie de melding doet ook bestanden op sporten.app kan zetten.
@@ -36,12 +37,14 @@ function gewijzigdeBestanden() {
 }
 
 const bestanden = gewijzigdeBestanden();
-const opElkePagina = bestanden === null || bestanden.some((b) => !b.startsWith('src/pages/'));
+const artikellijst = 'src/data/kennisbank.ts';
+const opElkePagina = bestanden === null || bestanden.some((b) => !b.startsWith('src/pages/') && b !== artikellijst);
+const heleKennisbank = bestanden?.includes(artikellijst) ?? false;
 const paden = (bestanden ?? []).map((b) => {
   const zonder = b.replace(/^src\/pages\//, '').replace(/\.(astro|md)$/, '').replace(/(^|\/)index$/, '');
   return zonder === '' ? `${site}/` : `${site}/${zonder}/`;
 });
-const urlList = opElkePagina ? alle : alle.filter((u) => paden.includes(u));
+const urlList = opElkePagina ? alle : alle.filter((u) => paden.includes(u) || (heleKennisbank && u.startsWith(`${site}/kennisbank/`)));
 
 if (urlList.length === 0) {
   console.log('Geen gewijzigde pagina\'s, niets te melden.');
