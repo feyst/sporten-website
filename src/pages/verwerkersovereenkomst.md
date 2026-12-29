@@ -216,8 +216,9 @@ geheimhouding daarvan.
    LightMedia bijgehouden en gepubliceerd. Wijzigingen daarin verlopen volgens artikel 7
    lid 2 respectievelijk artikel 6 lid 2 en vragen geen nieuw akkoord.
 2. Wijzigingen in de artikelen 1 tot en met 14 of in bijlage 1 kondigt LightMedia ten
-   minste 30 dagen voor de ingangsdatum aan bij het contactadres bedoeld in artikel 9 lid
-   4, met vermelding van wat er verandert en waarom. Maakt de Vereniging binnen die termijn
+   minste 30 dagen voor de ingangsdatum aan per e-mail aan de beheerders van de Vereniging of
+   aan het contactadres bedoeld in artikel 9 lid 4, met vermelding van wat er verandert en
+   waarom. Dat kan samen met het nieuws over een nieuwe versie van de Dienst. Maakt de Vereniging binnen die termijn
    geen bezwaar, dan geldt de nieuwe versie vanaf de ingangsdatum.
 3. Een wijziging die het beschermingsniveau voor betrokkenen verlaagt of de verplichtingen
    van de Vereniging verzwaart, geldt alleen met haar uitdrukkelijke instemming. Dat geldt
@@ -348,4 +349,4 @@ retentietermijn uit bijlage 2 (zie artikel 11 lid 3). Zie verder de privacyverkl
 |---|---|---|
 | 1 | 28 augustus 2026 | Eerste versie |
 | 2 | 26 november 2026 | Artikel 4 lid 7: instructie voor melden en ingrijpen in de clubchat. Bijlage 1: verwijderde chatberichten, blokkades en ingrijpen, met een bewaartermijn van zes maanden voor de inhoud van verwijderde berichten; chatgegevens blijven verder bewaard zolang de Vereniging de Dienst afneemt |
-| 3 | 29 december 2026 | Artikel 2: wie namens de Vereniging akkoord geeft, hoeft geen bestuurder te zijn. Artikel 4 lid 8: koppelingen die de Vereniging of een gebruiker zelf aanzet, met een eigen lijst op sporten.app/subverwerkers, en de aanpassing van leden 2 en 5 die daarbij hoort. Artikel 7: geen wachttijd voor een onderdeel dat de Vereniging zelf aanzet. Artikel 11: wat als bewijs bewaard blijft. Bijlage 1: toegangssleutels, bijlagen van verwijderde chatberichten en het wissen van oud-leden. Bijlage 2: de tweede inlogstap is per rol te kiezen, en wat er in logbestanden staat |
+| 3 | 29 december 2026 | Artikel 2: wie namens de Vereniging akkoord geeft, hoeft geen bestuurder te zijn. Artikel 4 lid 8: koppelingen die de Vereniging of een gebruiker zelf aanzet, met een eigen lijst op sporten.app/subverwerkers, en de aanpassing van leden 2 en 5 die daarbij hoort. Artikel 7: geen wachttijd voor een onderdeel dat de Vereniging zelf aanzet. Artikel 11: wat als bewijs bewaard blijft. Artikel 12: een wijziging mag ook per e-mail aan de beheerders worden aangekondigd. Bijlage 1: toegangssleutels, bijlagen van verwijderde chatberichten en het wissen van oud-leden. Bijlage 2: de tweede inlogstap is per rol te kiezen, en wat er in logbestanden staat |
