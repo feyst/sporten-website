@@ -25,8 +25,8 @@ export const artikelen: Artikel[] = [
     kop: 'Vrijwilligersvergoeding 2027: bedragen, regels en rekenvoorbeelden',
     kort: 'Wat je een trainer of andere vrijwilliger mag betalen, wat meetelt en wat er gebeurt als je erboven komt.',
     kruimel: 'Vrijwilligersvergoeding',
-    gepubliceerd: '2026-12-29',
-    gewijzigd: '2026-12-29',
+    gepubliceerd: '2027-01-01',
+    gewijzigd: '2027-01-01',
   },
   {
     slug: 'contributie-innen',
@@ -36,8 +36,8 @@ export const artikelen: Artikel[] = [
     kop: 'Contributie innen: zo pak je het aan',
     kort: 'Van het besluit in de ledenvergadering tot het lid dat na twee herinneringen nog niet heeft betaald.',
     kruimel: 'Contributie innen',
-    gepubliceerd: '2026-12-29',
-    gewijzigd: '2026-12-29',
+    gepubliceerd: '2027-01-01',
+    gewijzigd: '2027-01-01',
   },
   {
     slug: 'automatische-incasso',
@@ -47,8 +47,8 @@ export const artikelen: Artikel[] = [
     kop: 'Automatische incasso voor je vereniging regelen',
     kort: 'Het contract met de bank, de machtiging van je leden, de termijnen en de terugboekingen.',
     kruimel: 'Automatische incasso',
-    gepubliceerd: '2026-12-29',
-    gewijzigd: '2026-12-29',
+    gepubliceerd: '2027-01-01',
+    gewijzigd: '2027-01-01',
   },
   {
     slug: 'kascommissie',
@@ -59,7 +59,7 @@ export const artikelen: Artikel[] = [
     kort: 'Wat je controleert en wat je opschrijft, met een checklist en een voorbeeldverslag in Word.',
     kruimel: 'Kascommissie',
     gepubliceerd: '2026-10-24',
-    gewijzigd: '2026-12-29',
+    gewijzigd: '2027-01-01',
   },
   {
     slug: 'triathlonvereniging-en-ntb',
@@ -69,8 +69,8 @@ export const artikelen: Artikel[] = [
     kop: 'Leden van je triathlonvereniging aan- en afmelden bij de NTB',
     kort: 'De data, de tarieven van 2027 en het NTB ID, voor de secretaris van een triathlonclub.',
     kruimel: 'Triathlonvereniging en NTB',
-    gepubliceerd: '2026-12-29',
-    gewijzigd: '2026-12-29',
+    gepubliceerd: '2027-01-01',
+    gewijzigd: '2027-01-01',
   },
   {
     slug: 'overstappen-van-sportlink',
@@ -80,8 +80,8 @@ export const artikelen: Artikel[] = [
     kop: 'Overstappen van Sportlink: wat kan wel en wat niet?',
     kort: 'Waarom je eerst bij je bond navraagt wat moet, en hoe je daarna je ledenlijst en boekhouding overzet.',
     kruimel: 'Overstappen van Sportlink',
-    gepubliceerd: '2026-12-29',
-    gewijzigd: '2026-12-29',
+    gepubliceerd: '2027-01-01',
+    gewijzigd: '2027-01-01',
   },
 ];
 
