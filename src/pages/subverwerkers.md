@@ -3,7 +3,7 @@ layout: ../layouts/Juridisch.astro
 titel: Subverwerkers | Sporten.app
 beschrijving: De actuele lijst met subverwerkers van Sporten.app — welke partijen wij inschakelen, welke gegevens zij zien en waar zij verwerken, en de koppelingen die u zelf kunt aanzetten.
 versie: '2'
-datum: 29 december 2026
+datum: 2 januari 2027
 ---
 
 # <span>Sub</span>verwerkers
@@ -22,7 +22,7 @@ wijzigt er een, dan brengen wij een nieuwe versie uit en melden wij dat vooraf.
 | AhaSend B.V. | Het versturen van e-mail met terugkoppeling over de bezorging; neemt die taak over van Your Hosting zodra wij overstappen | Afzender, ontvanger, onderwerp en inhoud van uitgaande berichten, inclusief bijlagen zoals een factuur | Nederland, met hosting in Duitsland, Finland, Bulgarije en Noorwegen — geen doorgifte buiten de EER |
 | Google Ireland Ltd. (Firebase Cloud Messaging) | Pushmeldingen in de webbrowser | Pushtoken en de inhoud van de melding | EU en VS — EU-VS Data Privacy Framework en standaardcontractbepalingen |
 | Expo (650 Industries, Inc.) | Pushmeldingen in de app, en het ophalen van app-updates bij het opstarten | Pushtoken, de inhoud van de melding, en bij een update-controle het IP-adres en apparaatgegevens | VS — standaardcontractbepalingen |
-| HostYourAI B.V. | Automatisch uitlezen van een bon of inkoopfactuur; **alleen als de vereniging dit zelf aanzet** | De inhoud van het aangeboden document, dus bedragen, IBAN, factuurnummer en de namen die erop staan | Nederland en overige EU — geen doorgifte buiten de EER |
+| HostYourAI B.V. | Automatisch uitlezen van een bon of inkoopfactuur, en beantwoorden van vragen over het gebruik van het portaal; **elk alleen als de vereniging dit zelf aanzet** | Bij uitlezen: de inhoud van het aangeboden document, dus bedragen, IBAN, factuurnummer en de namen die erop staan. Bij een vraag: de tekst van de vraag | Nederland en overige EU — geen doorgifte buiten de EER |
 | Contabo GmbH | Uitwijk: het draaien van de applicatie, de database en de bestandsopslag wanneer onze eigen apparatuur uitvalt | Alle gegevens die de Dienst verwerkt | Duitsland — geen doorgifte buiten de EER |
 | Pingen AG | Facturen en herinneringen per post versturen, voor leden die u niet per e-mail bereikt | Naam en adres van de ontvanger en de inhoud van de brief | Zwitserland, drukwerk in Nederland — adequaatheidsbesluit van de Europese Commissie voor Zwitserland |
 
@@ -52,4 +52,4 @@ lijst staat.
 | Versie | Datum | Wijziging |
 |---|---|---|
 | 1 | 28 augustus 2026 | Eerste versie |
-| 2 | 29 december 2026 | Geen nieuwe subverwerkers. Toegevoegd: de lijst met koppelingen die u zelf aanzet |
+| 2 | 2 januari 2027 | Geen nieuwe subverwerkers. HostYourAI kan ook vragen over het portaal beantwoorden, als de vereniging dat aanzet. Toegevoegd: de lijst met koppelingen die u zelf aanzet |
