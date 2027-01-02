@@ -1,0 +1,181 @@
+---
+import Artikel from '../../layouts/Artikel.astro';
+import WhatsAppLink from '../../components/WhatsAppLink.astro';
+import DeelLinks from '../../components/DeelLinks.astro';
+import PortaalBeeld from '../../components/PortaalBeeld.astro';
+
+const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+
+const vragen = [
+  {
+    v: 'Hoe lang mag een vereniging gegevens van oud-leden bewaren?',
+    a: 'Niet langer dan nodig. De wet noemt geen vaste termijn voor een ledenlijst. Het advies aan sportverenigingen is om een korte termijn te kiezen en in elk geval niet langer dan twee jaar na het einde van het lidmaatschap te bewaren. Facturen en boekingen bewaar je zeven jaar.',
+  },
+  {
+    v: 'Mogen leden de ledenlijst inzien?',
+    a: 'Niet zomaar. Volgens de KVK mag je een ledenlijst alleen met toestemming aan andere leden geven, en dan alleen met de gegevens die nodig zijn.',
+  },
+  {
+    v: 'Wie is verantwoordelijk voor de ledenadministratie?',
+    a: 'Het bestuur. Vaak doet de secretaris het werk, of een aparte ledenadministrateur, maar het bestuur blijft ervoor verantwoordelijk dat de gegevens kloppen en goed beveiligd zijn.',
+  },
+  {
+    v: 'Moet je toestemming vragen om gegevens van leden vast te leggen?',
+    a: 'Voor de gegevens die je nodig hebt om het lidmaatschap uit te voeren, zoals naam, adres en geboortedatum, niet. Voor andere dingen, zoals herkenbare foto\'s op de website, wel. Bij kinderen onder de 16 geeft een ouder of voogd die toestemming.',
+  },
+];
+---
+
+<Artikel slug="ledenadministratie-bijhouden" vragen={vragen} leesOok={['ledenadministratie-excel', 'contributie-innen', 'triathlonvereniging-en-ntb']}
+  bronnen={[
+    { naam: 'NTB: veelgestelde vragen over de AVG voor sportverenigingen (pdf)', url: 'https://www.triathlonbond.nl/wp-content/uploads/download-privacywetgeving-faq-avg-sportverenigingen.pdf' },
+    { naam: 'KVK: dit betekent privacywet AVG voor je vereniging of stichting', url: 'https://www.kvk.nl/wetten-en-regels/ga-als-vereniging-goed-om-met-privacy-en-avg/' },
+    { naam: 'Belastingdienst: hoelang moet u gegevens bewaren?', url: 'https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/ondernemen/administratie/hoelang-moet-u-gegevens-bewaren' },
+    { naam: 'Rijksoverheid: welke organisaties mogen mijn burgerservicenummer gebruiken?', url: 'https://www.rijksoverheid.nl/onderwerpen/privacy-en-persoonsgegevens/vraag-en-antwoord/welke-organisaties-mogen-mijn-burgerservicenummer-bsn-gebruiken' },
+  ]}>
+  <Fragment slot="inleiding">
+    <p>
+      Je neemt de ledenadministratie over, of je bouwt hem voor het eerst op. Dit leg je vast, dit loop je elk jaar na, en dit
+      gooi je weg als iemand stopt.
+    </p>
+  </Fragment>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Welke gegevens leg je vast?</h2>
+      <p>
+        De regel is kort: leg vast wat je nodig hebt voor het lidmaatschap, en niet meer. Voor de meeste sportverenigingen
+        komt dat hierop neer:
+      </p>
+      <ul class="opsom">
+        <li>Naam, adres, e-mailadres en telefoonnummer.</li>
+        <li>Geboortedatum, voor de leeftijdsgroep en de contributie.</li>
+        <li>De lidsoort: gewoon lid, jeugdlid, donateur, proeflid.</li>
+        <li>Sinds wanneer iemand lid is, en per wanneer hij heeft opgezegd.</li>
+        <li>Het bondsnummer, als je sportbond daarmee werkt.</li>
+        <li>Bij jeugdleden: de naam en het nummer van een ouder of verzorger.</li>
+        <li>Welke toestemmingen iemand gaf, bijvoorbeeld voor foto's, en wanneer.</li>
+      </ul>
+      <p>
+        Het rekeningnummer hoort bij de incassomachtiging, niet in een lijst die meer mensen zien. Het
+        burgerservicenummer mag je niet vastleggen: buiten de overheid mag dat alleen als een wet het toestaat.
+      </p>
+      <p>
+        Heb je nog geen lijst? Begin met onze <a href={`${basis}kennisbank/ledenadministratie-excel/`}>gratis ledenlijst in Excel</a>.
+      </p>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Wie mag wat zien?</h2>
+      <p>
+        Niet iedereen in de club heeft de hele lijst nodig. Spreek per taak af wat iemand ziet, en schrijf dat op.
+      </p>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Wie</th><th>Wat diegene nodig heeft</th></tr></thead>
+          <tbody>
+            <tr><td>Secretaris</td><td>De hele ledenlijst, want die houdt hem bij.</td></tr>
+            <tr><td>Penningmeester</td><td>Naam, adres, e-mail en lidsoort voor de facturen, en de machtigingen.</td></tr>
+            <tr><td>Trainer</td><td>Wie er in zijn groep zit, en wie hij belt bij een ongeluk.</td></tr>
+            <tr><td>Andere leden</td><td>Niets, tenzij iemand daar toestemming voor gaf.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Stopt een bestuurslid of trainer, trek dan dezelfde week zijn toegang in. Staat de lijst in een bestand op zijn laptop,
+        vraag dan of hij het verwijdert.
+      </p>
+    </div>
+      <PortaalBeeld
+        naam="rollen-en-rechten" breed={[2336, 1368]} smal={[1600, 1088]}
+        alt="Een tabel met rollen zoals bestuur, kascommissie en penningmeester, met per rol een vinkje bij elk recht"
+      >
+        In Sporten.app leg je dit vast met rollen: per rol vink je aan wat iemand mag zien.
+      </PortaalBeeld>
+    </div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Wat doe je door het jaar heen?</h2>
+      <h3>Als iemand lid wordt</h3>
+      <p>
+        Controleer de naam, de geboortedatum en het e-mailadres, kies de lidsoort en leg de begindatum vast. Is het lid jonger dan 16,
+        dan geeft een ouder of voogd toestemming. Werkt je club met een sportbond, meld het nieuwe lid daar dan ook aan.
+      </p>
+      <h3>Vóór de contributieronde</h3>
+      <p>
+        Loop na of iedereen de juiste lidsoort heeft. Wie dit jaar uit de jeugd is gegroeid, betaalt misschien een ander bedrag. Kijk ook of er
+        leden zijn zonder e-mailadres. Daarna kun je <a href={`${basis}kennisbank/contributie-innen/`}>de contributie innen</a>.
+      </p>
+      <h3>Vóór de ledenvergadering</h3>
+      <p>
+        Uit de ledenlijst blijkt wie je uitnodigt en wie mag stemmen. In de statuten staat welke leden stemrecht hebben; donateurs hebben dat
+        vaak niet.
+      </p>
+      <h3>Eén keer per jaar</h3>
+      <p>
+        Vergelijk je lijst met die van de bond, en vraag leden of hun adres en telefoonnummer nog kloppen. Betaal je de bond per lid, dan kost
+        een vergeten afmelding geld. Voor triathlonclubs staan de data in
+        <a href={`${basis}kennisbank/triathlonvereniging-en-ntb/`}>leden aan- en afmelden bij de NTB</a>.
+      </p>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Wat doe je als een lid opzegt?</h2>
+      <ol class="opsom cijfers">
+        <li>Bevestig de opzegging, met de datum waarop het lidmaatschap eindigt. De opzegtermijn staat in de statuten.</li>
+        <li>Vul de einddatum in. Haal de rij nog niet weg, want je hebt hem nodig voor de laatste factuur.</li>
+        <li>Meld het lid af bij de sportbond.</li>
+        <li>Trek zijn toegang in tot de app, de groepen en gedeelde mappen.</li>
+        <li>Stop de incasso als alles is betaald.</li>
+        <li>Zet in je agenda wanneer je zijn gegevens weggooit.</li>
+      </ol>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Hoe lang bewaar je de gegevens?</h2>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Gegevens</th><th>Hoe lang</th></tr></thead>
+          <tbody>
+            <tr><td>Gegevens van een lid</td><td>Zolang iemand lid is.</td></tr>
+            <tr><td>Gegevens van een oud-lid</td><td>Niet langer dan nodig. Het advies aan sportverenigingen: in elk geval niet langer dan twee jaar.</td></tr>
+            <tr><td>Facturen, betalingen en boekingen</td><td>Zeven jaar, vanwege de fiscale bewaarplicht.</td></tr>
+            <tr><td>Oud-leden die je wilt blijven uitnodigen</td><td>Zolang ze daar toestemming voor geven. Vraag het als ze opzeggen.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Oudere handleidingen noemen twee jaar alsof het de regel is. Die termijn komt uit de privacywet van vóór 2018. De AVG zegt alleen dat je
+        gegevens niet langer bewaart dan nodig, dus je kiest zelf een termijn en legt uit waarom.
+      </p>
+      <p>
+        Zet de termijn in je privacyverklaring en houd je eraan. Gooi je gegevens weg, denk dan ook aan oude kopieën: bijlagen in de mail, een
+        export op een laptop, de lijst van het jeugdkamp.
+      </p>
+      <DeelLinks url="https://sporten.app/kennisbank/ledenadministratie-bijhouden/" tekst="Ledenadministratie bijhouden: wat leg je vast en hoe lang bewaar je het?" aan="je secretaris of bestuur" />
+    </div></div>
+  </section>
+
+  <section slot="afsluiting" class="vlak">
+    <div class="container">
+      <h2>Liever een programma dat meehelpt?</h2>
+      <p class="sectie-intro">
+        In de <a href={`${basis}functies/ledenadministratie/`}>ledenadministratie van Sporten.app</a> passen leden hun eigen adres aan en
+        bepaal je per rol wie wat ziet.
+      </p>
+      <div class="cta-rij">
+        <a class="knop" href="mailto:info@sporten.app?subject=Videobellen%20over%20de%20ledenadministratie">Plan een gesprek</a>
+        <a class="knop rand" href={`${basis}prijzen/`}>Bekijk de prijzen</a>
+        <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
+      </div>
+    </div>
+  </section>
+</Artikel>

@@ -18,6 +18,28 @@ export interface Artikel {
 
 export const artikelen: Artikel[] = [
   {
+    slug: 'ledenadministratie-bijhouden',
+    titel: 'Ledenadministratie bijhouden: wat, wie en hoe lang | Sporten.app',
+    beschrijving:
+      'Ledenadministratie van je vereniging bijhouden: welke gegevens je vastlegt, wie ze mag zien, hoe lang je ze bewaart en wat je doet als een lid opzegt.',
+    kop: 'Ledenadministratie bijhouden: wat leg je vast en hoe lang bewaar je het?',
+    kort: 'Welke gegevens je nodig hebt, wie erbij mag, wat je elk jaar naloopt en wat je weggooit als iemand stopt.',
+    kruimel: 'Ledenadministratie bijhouden',
+    gepubliceerd: '2027-01-02',
+    gewijzigd: '2027-01-02',
+  },
+  {
+    slug: 'ledenadministratie-excel',
+    titel: 'Ledenadministratie in Excel: gratis ledenlijst | Sporten.app',
+    beschrijving:
+      'Ledenadministratie in Excel voor je vereniging: download een gratis ledenlijst en lees welke kolommen je nodig hebt, wat er niet in hoort en wanneer Excel knelt.',
+    kop: 'Ledenadministratie in Excel, met gratis ledenlijst',
+    kort: 'Een ledenlijst om te downloaden, welke kolommen je nodig hebt en wanneer een spreadsheet niet meer genoeg is.',
+    kruimel: 'Ledenadministratie in Excel',
+    gepubliceerd: '2027-01-02',
+    gewijzigd: '2027-01-02',
+  },
+  {
     slug: 'vrijwilligersvergoeding',
     titel: 'Vrijwilligersvergoeding 2027: bedragen en regels | Sporten.app',
     beschrijving:
