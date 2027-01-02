@@ -2,8 +2,8 @@
 layout: ../layouts/Juridisch.astro
 titel: Verwerkersovereenkomst | Sporten.app
 beschrijving: De verwerkersovereenkomst van Sporten.app, opgesteld langs artikel 28 AVG — wat wij namens uw vereniging verwerken, hoe wij dat beveiligen en welke afspraken daarbij horen.
-versie: '2'
-datum: 26 november 2026
+versie: '3'
+datum: 29 december 2026
 ---
 
 # <span>Verwerkers</span>overeenkomst
@@ -41,9 +41,10 @@ beschreven in de overwegingen.
 
 ## Artikel 2 — Totstandkoming, akkoord en duur
 
-1. Deze overeenkomst komt tot stand doordat een bestuurder die de Vereniging mag
-   vertegenwoordigen namens haar akkoord geeft. Dat kan per e-mail vanaf het bestuursadres
-   van de Vereniging, of bij de aanmelding in het beheerportaal. Een handtekening is niet
+1. Deze overeenkomst komt tot stand doordat iemand namens de Vereniging akkoord geeft: bij
+   de registratie van de Vereniging, of per e-mail vanaf het bestuursadres van de
+   Vereniging. Welke functie diegene heeft, maakt niet uit. Wie akkoord
+   geeft, verklaart dat hij dat namens de Vereniging mag doen. Een handtekening is niet
    nodig.
 2. Wil de Vereniging een ondertekend exemplaar voor haar eigen administratie, dan stuurt
    LightMedia dat op verzoek toe.
@@ -69,16 +70,17 @@ categorieën betrokkenen staan in **bijlage 1**.
    normale gebruik van de Dienst door de Vereniging en haar leden geldt als zo'n
    instructie.
 2. LightMedia gebruikt de persoonsgegevens niet voor eigen doeleinden en verstrekt ze niet
-   aan derden, behalve aan de subverwerkers bedoeld in artikel 7 of wanneer een wettelijke
-   verplichting daartoe dwingt. In dat laatste geval informeert LightMedia de Vereniging
-   vooraf, tenzij de wet dat verbiedt.
+   aan derden, behalve aan de subverwerkers bedoeld in artikel 7, via een koppeling als
+   bedoeld in lid 8, of wanneer een wettelijke verplichting daartoe dwingt. In dat laatste
+   geval informeert LightMedia de Vereniging vooraf, tenzij de wet dat verbiedt.
 3. Meent LightMedia dat een instructie in strijd is met de AVG, dan meldt zij dat direct
    aan de Vereniging.
 4. Voor een instructie die buiten het normale gebruik van de Dienst valt en die
    noemenswaardig werk kost, stellen partijen vooraf samen vast wat er gebeurt en wat het
    kost.
 5. Doorgifte naar landen buiten de Europese Economische Ruimte vindt alleen plaats zoals
-   beschreven in de subverwerkerslijst bedoeld in artikel 7, met passende waarborgen.
+   beschreven in de subverwerkerslijst bedoeld in artikel 7, met passende waarborgen. Voor
+   een koppeling als bedoeld in lid 8 beoordeelt de Vereniging zelf of doorgifte past.
 6. De Vereniging bepaalt zelf welke rollen en rechten zij binnen de Dienst toekent, en
    daarmee wie binnen haar vereniging welke gegevens ziet. Zij houdt die toekenning juist
    en actueel, ook wanneer een bestuurder, trainer of vrijwilliger vertrekt. LightMedia
@@ -90,6 +92,20 @@ categorieën betrokkenen staan in **bijlage 1**.
    artikel 5 van de gebruiksvoorwaarden. Daarvoor ziet LightMedia het gemelde bericht en de
    berichten eromheen in, ook in een besloten kanaal. Dat is geen rol binnen de Vereniging
    als bedoeld in lid 6.
+8. De Vereniging en haar gebruikers kunnen de Dienst koppelen aan een dienst van een ander,
+   zoals een bank, een sportbond of een nieuwsbriefdienst. Daarvoor geldt het volgende:
+   - Een koppeling staat uit tot iemand die daar de rechten voor heeft, haar zelf aanzet.
+     Daarmee geeft de Vereniging LightMedia de instructie om de gegevens voor die koppeling
+     uit te wisselen.
+   - De andere partij is geen subverwerker van LightMedia. Zij verwerkt de gegevens onder
+     haar eigen verantwoordelijkheid of op grond van haar eigen afspraken met de Vereniging
+     of de gebruiker.
+   - De Vereniging kan op elk moment stoppen dat haar gegevens via een koppeling worden
+     uitgewisseld.
+   - Welke koppelingen er zijn, met wie en om welke gegevens het gaat, staat in de lijst met
+     koppelingen op **[sporten.app/subverwerkers](https://sporten.app/subverwerkers)**.
+     LightMedia houdt die lijst actueel. Een nieuwe koppeling vraagt geen akkoord en geen
+     nieuwe versie van deze overeenkomst: zij doet niets totdat iemand haar aanzet.
 
 ## Artikel 5 — Geheimhouding
 
@@ -115,7 +131,10 @@ geheimhouding daarvan.
 2. Wil LightMedia een subverwerker toevoegen of vervangen, dan brengt zij een nieuwe versie
    van de lijst uit, waarin de wijzigingstabel vermeldt wat er is veranderd, en meldt zij
    dat ten minste 30 dagen voor de ingangsdatum: per e-mail aan het contactadres bedoeld in
-   artikel 9 lid 4, of met een duidelijke melding in het beheerportaal.
+   artikel 9 lid 4, of met een duidelijke melding in het beheerportaal. Die termijn geldt niet
+   voor een subverwerker die alleen wordt ingezet voor een onderdeel dat standaard uit staat:
+   die wordt voor de Vereniging pas ingezet als zij dat onderdeel zelf aanzet, en daarmee
+   stemt zij ermee in.
 3. Maakt de Vereniging binnen de termijn van lid 2 schriftelijk bezwaar op redelijke, met
    gegevensbescherming samenhangende gronden, dan treden partijen in overleg; leidt dat
    niet tot een oplossing, dan mag de Vereniging de dienstverlening beëindigen tegen de
@@ -182,7 +201,9 @@ geheimhouding daarvan.
    LightMedia over tot wissen.
 3. Gegevens in back-ups worden uiterlijk aan het einde van de back-upretentietermijn
    (bijlage 2) gewist. Wettelijke bewaarplichten blijven onverlet.
-4. Op verzoek bevestigt LightMedia de wissing schriftelijk.
+4. Op verzoek bevestigt LightMedia de wissing schriftelijk. Als bewijs van de overeenkomst en
+   van de wissing bewaart zij zeven jaar de naam van de Vereniging, de datums, de aantallen
+   gewiste gegevens en de vastlegging bedoeld in artikel 2 lid 3.
 5. Komt LightMedia een verplichting uit deze overeenkomst niet na, dan kan de Vereniging
    verlangen dat de betrokken verwerking wordt opgeschort totdat dat is hersteld.
 6. De Vereniging kan de dienstverlening beëindigen wanneer LightMedia wezenlijk of herhaald
@@ -195,8 +216,9 @@ geheimhouding daarvan.
    LightMedia bijgehouden en gepubliceerd. Wijzigingen daarin verlopen volgens artikel 7
    lid 2 respectievelijk artikel 6 lid 2 en vragen geen nieuw akkoord.
 2. Wijzigingen in de artikelen 1 tot en met 14 of in bijlage 1 kondigt LightMedia ten
-   minste 30 dagen voor de ingangsdatum aan bij het contactadres bedoeld in artikel 9 lid
-   4, met vermelding van wat er verandert en waarom. Maakt de Vereniging binnen die termijn
+   minste 30 dagen voor de ingangsdatum aan per e-mail aan de beheerders van de Vereniging of
+   aan het contactadres bedoeld in artikel 9 lid 4, met vermelding van wat er verandert en
+   waarom. Dat kan samen met het nieuws over een nieuwe versie van de Dienst. Maakt de Vereniging binnen die termijn
    geen bezwaar, dan geldt de nieuwe versie vanaf de ingangsdatum.
 3. Een wijziging die het beschermingsniveau voor betrokkenen verlaagt of de verplichtingen
    van de Vereniging verzwaart, geldt alleen met haar uitdrukkelijke instemming. Dat geldt
@@ -246,14 +268,18 @@ gegevens vastlegt.
 | Lidmaatschapsgegevens: lidsoort, rollen, groepen, begin- en einddatum | Ledenadministratie en toegang tot de Dienst |
 | Inschrijvingen, aanwezigheid en trainersinzet | Activiteitenbeheer |
 | Chatberichten, bijlagen en meldingen | Communicatie binnen de club |
-| Tekst en foto van verwijderde chatberichten, blokkades en ingrijpen in de chat | Beoordelen van meldingen, en onderbouwing van een melding, aangifte of geschil |
+| Tekst en bijlagen van verwijderde chatberichten, blokkades en ingrijpen in de chat | Beoordelen van meldingen, en onderbouwing van een melding, aangifte of geschil |
 | Noodcontacten: naam, telefoonnummer en relatie, en het logboek van opvragingen | Bereikbaarheid bij een ongeval, en toezicht op wie die gegevens opvroeg |
 | Toestemmingen: welke, wanneer, door wie gegeven en wanneer ingetrokken | Onderbouwing van toestemming, bijvoorbeeld voor beeldmateriaal |
 | Documenten bij een lid, zoals een VOG, gedragscode, diploma, EHBO-certificaat, startlicentie of inschrijfformulier | Vastleggen van wat de Vereniging van een lid of vrijwilliger verlangt |
 | Financiële gegevens: facturen, contributie, IBAN, incassomachtigingen, declaraties met bonnen en trainersvergoedingen | Financiële administratie van de Vereniging |
 | E-mail die binnenkomt op het factuuradres van de Vereniging | Verwerken van inkoopfacturen |
-| Inloggegevens: wachtwoord (uitsluitend gehasht), tweestapsverificatie, sessies en tokens | Toegang en beveiliging |
+| Inloggegevens: wachtwoord (uitsluitend gehasht), tweestapsverificatie, toegangssleutels (passkeys), sessies en tokens | Toegang en beveiliging |
 | IP-adres, apparaat- en versie-informatie, pushtokens | Beveiliging, foutdetectie, ondersteuning en het versturen van meldingen |
+
+**Koppelingen die de Vereniging of een gebruiker zelf aanzet** (artikel 4 lid 8) staan met de
+gegevens die zij uitwisselen in de lijst met koppelingen op
+[sporten.app/subverwerkers](https://sporten.app/subverwerkers).
 
 **Bijzondere en strafrechtelijke gegevens:** de Dienst is er niet op ingericht bijzondere
 categorieën persoonsgegevens te verwerken. Twee dingen kunnen daar toch onder vallen en
@@ -268,10 +294,12 @@ opvraging vast.
 **Bewaartermijnen:** gegevens worden bewaard zolang het lidmaatschap of de rol dat vereist.
 Financiële gegevens bewaart de Vereniging tot zeven jaar na afloop van het boekjaar
 waarop zij betrekking hebben, op grond van de fiscale bewaarplicht.
-Documenten bij een lid verdwijnen met het lid. De tekst en foto van een verwijderd
+De Vereniging kan een oud-lid laten wissen, of kiezen na hoeveel jaar dat vanzelf gebeurt.
+Documenten bij een lid verdwijnen met het lid. De tekst en bijlagen van een verwijderd
 chatbericht worden zes maanden na het verwijderen gewist, ook uit de kopie bij een melding.
 Chatberichten, meldingen, blokkades en de vastlegging van ingrijpen in de chat blijven
-verder bewaard zolang de Vereniging de Dienst afneemt, ook als een lid vertrekt. Gegevens in back-ups verdwijnen mee met de
+verder bewaard zolang de Vereniging de Dienst afneemt, ook als een lid vertrekt; is het lid
+gewist, dan staan zijn berichten er zonder zijn naam. Gegevens in back-ups verdwijnen mee met de
 retentietermijn uit bijlage 2 (zie artikel 11 lid 3). Zie verder de privacyverklaring.
 
 ## Bijlage 2 — Beveiligingsmaatregelen
@@ -287,7 +315,9 @@ retentietermijn uit bijlage 2 (zie artikel 11 lid 3). Zie verder de privacyverkl
   langst bewaarde back-up is dus ongeveer **twee jaar** oud. Die lange termijn is een
   bewuste keuze: gijzelsoftware wordt vaak pas ontdekt wanneer de recente back-ups al
   besmet zijn.
-- Toegang tot het beheerportaal vereist tweestapsverificatie (TOTP).
+- Inloggen in het beheerportaal kan met een tweede stap: een code uit een authenticator-app,
+  of een toegangssleutel (passkey). De Vereniging bepaalt per rol of die tweede stap verplicht
+  is. Bij een nieuwe vereniging staat dat aan voor de bestuursrollen.
 - Toegang tot productiesystemen is beperkt tot de beheerder en verloopt via versleutelde
   verbindingen.
 - De apparatuur staat binnen de Europese Economische Ruimte op een locatie die niet voor
@@ -300,8 +330,11 @@ retentietermijn uit bijlage 2 (zie artikel 11 lid 3). Zie verder de privacyverkl
   onderdelen, zoals noodcontacten en documenten bij een lid, staan achter een apart recht.
   Welke rol wie krijgt, bepaalt de vereniging zelf — zie artikel 4 lid 6.
 - Het opvragen van noodcontacten wordt vastgelegd en gemeld aan wie daarop toeziet.
-- Persoonsgegevens worden niet in logbestanden geschreven; velden die naar een persoon
-  herleiden zijn in de programmacode als gevoelig gemarkeerd, ook in foutmeldingen.
+- Logbestanden bevatten het IP-adres en de browsergegevens van een verzoek, om misbruik en
+  storingen te kunnen onderzoeken. Andere persoonsgegevens blijven daar zoveel mogelijk
+  buiten: velden die naar een persoon herleiden zijn in de programmacode als gevoelig
+  gemarkeerd, ook in foutmeldingen. Is een logbestand vol, dan wordt het oudste deel vanzelf
+  gewist.
 - Sessies en toegangstokens kunnen per lid worden ingetrokken; een wachtwoordwijziging
   beëindigt alle andere sessies en apparaten.
 - Systemen en afhankelijkheden worden actueel gehouden.
@@ -316,3 +349,4 @@ retentietermijn uit bijlage 2 (zie artikel 11 lid 3). Zie verder de privacyverkl
 |---|---|---|
 | 1 | 28 augustus 2026 | Eerste versie |
 | 2 | 26 november 2026 | Artikel 4 lid 7: instructie voor melden en ingrijpen in de clubchat. Bijlage 1: verwijderde chatberichten, blokkades en ingrijpen, met een bewaartermijn van zes maanden voor de inhoud van verwijderde berichten; chatgegevens blijven verder bewaard zolang de Vereniging de Dienst afneemt |
+| 3 | 29 december 2026 | Artikel 2: wie namens de Vereniging akkoord geeft, hoeft geen bestuurder te zijn. Artikel 4 lid 8: koppelingen die de Vereniging of een gebruiker zelf aanzet, met een eigen lijst op sporten.app/subverwerkers, en de aanpassing van leden 2 en 5 die daarbij hoort. Artikel 7: geen wachttijd voor een onderdeel dat de Vereniging zelf aanzet. Artikel 11: wat als bewijs bewaard blijft. Artikel 12: een wijziging mag ook per e-mail aan de beheerders worden aangekondigd. Bijlage 1: toegangssleutels, bijlagen van verwijderde chatberichten en het wissen van oud-leden. Bijlage 2: de tweede inlogstap is per rol te kiezen, en wat er in logbestanden staat |
