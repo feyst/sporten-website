@@ -113,7 +113,7 @@ for t in [
     'Stopt iemand, vul dan "Opgezegd per" in. Haal de rij pas weg als je de gegevens niet meer nodig hebt.',
     'Lidsoorten voeg je toe op het blad Overzicht. Ze komen daarna in de keuzelijst op het blad Leden.',
     'Zet geen burgerservicenummer, medische gegevens of kopie van een identiteitsbewijs in deze lijst.',
-    'Beveilig het bestand met een wachtwoord (Bestand, Info, Werkmap beveiligen) en mail het niet rond.',
+    'Beveilig het bestand met een wachtwoord (Bestand, Info, Werkmap beveiligen, Versleutelen met wachtwoord) en mail het niet rond.',
     'Spreek af wie de lijst bijwerkt. Er is één versie, op één plek.',
     'Meer uitleg: https://sporten.app/kennisbank/ledenadministratie-excel/',
 ]:

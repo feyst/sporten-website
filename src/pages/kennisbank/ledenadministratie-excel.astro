@@ -41,8 +41,8 @@ const vragen = [
     <div class="container"><div class="lees">
       <h2>Wat zit er in de ledenlijst?</h2>
       <figure class="blad">
-        <img src={`${basis}img/kennisbank/ledenlijst-excel-voorbeeld.webp`} width="1258" height="121" loading="lazy" decoding="async"
-          alt="Het blad Leden in de spreadsheet, met de kolommen lidnummer, voornaam, tussenvoegsel, achternaam, geboortedatum, adres en woonplaats en drie verzonnen leden" />
+        <div class="schuif"><img src={`${basis}img/kennisbank/ledenlijst-excel-voorbeeld.webp`} width="1258" height="121" loading="lazy" decoding="async"
+          alt="Het blad Leden in de spreadsheet, met de kolommen lidnummer, voornaam, tussenvoegsel, achternaam, geboortedatum, adres en woonplaats en drie verzonnen leden" /></div>
         <figcaption>Het eerste deel van het blad Leden, met de drie voorbeelden.</figcaption>
       </figure>
       <p>Het bestand heeft drie bladen.</p>
@@ -91,7 +91,7 @@ const vragen = [
       <ol class="opsom cijfers">
         <li><strong>Eén bestand, op één plek.</strong> Zet het in een gedeelde map waar alleen het bestuur bij kan. Mail geen kopieën rond, want dan is er al snel meer dan één versie.</li>
         <li><strong>Eén persoon werkt hem bij.</strong> Anderen geven wijzigingen aan hem of haar door.</li>
-        <li><strong>Een wachtwoord op het bestand.</strong> In Excel zit dat onder Bestand, Info, Werkmap beveiligen. Stuur het wachtwoord niet in dezelfde mail mee.</li>
+        <li><strong>Een wachtwoord op het bestand.</strong> In Excel zit dat onder Bestand, Info, Werkmap beveiligen, Versleutelen met wachtwoord. Stuur het wachtwoord niet in dezelfde mail mee.</li>
         <li><strong>Stuur nooit de hele lijst door.</strong> Heeft de trainer een lijstje nodig, maak dan een kopie met alleen de namen en telefoonnummers van zijn groep.</li>
         <li><strong>Loop de lijst twee keer per jaar na.</strong> Bijvoorbeeld vóór de contributieronde en vóór de ledenvergadering.</li>
       </ol>
@@ -143,6 +143,8 @@ const vragen = [
 
 <style>
   .blad { margin: 18px 0; }
-  .blad img { display: block; width: 100%; height: auto; padding: 10px; background: #fff; border: 1px solid var(--rand); border-radius: 10px; }
+  .schuif { overflow-x: auto; padding: 10px; background: #fff; border: 1px solid var(--rand); border-radius: 10px; }
+  /* Op een telefoon schuif je opzij, anders zijn de letters niet te lezen. */
+  .blad img { display: block; width: 100%; min-width: 640px; height: auto; }
   .blad figcaption { margin-top: 8px; font-size: 14px; color: var(--dim); }
 </style>
