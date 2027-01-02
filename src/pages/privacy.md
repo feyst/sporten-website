@@ -3,7 +3,7 @@ layout: ../layouts/Juridisch.astro
 titel: 'Privacyverklaring | Sporten.app'
 beschrijving: 'Privacyverklaring van Sporten.app: welke gegevens wij van leden van sportverenigingen verwerken, waarvoor wij ze gebruiken en welke rechten u heeft.'
 versie: '4'
-datum: 29 december 2026
+datum: 2 januari 2027
 ---
 
 # <span>Privacy</span>verklaring
@@ -146,13 +146,15 @@ voor hun eigen doeleinden; daar zijn zij zelf verantwoordelijk voor.
 
 Wij verkopen uw gegevens niet en geven ze niet door voor doeleinden van anderen. Wij delen
 ze met uw vereniging, met de partijen op de subverwerkerslijst voor zover zij die nodig
-hebben om hun taak uit te voeren, met een dienst die uw vereniging zelf koppelt, en verder
-alleen wanneer de wet ons daartoe verplicht. In dat laatste geval informeren wij de
+hebben om hun taak uit te voeren, met een dienst die uw vereniging of een gebruiker zelf
+koppelt, en verder alleen wanneer de wet ons daartoe verplicht. In dat laatste geval informeren wij de
 vereniging vooraf, tenzij dat wettelijk niet mag.
 
 Uw vereniging kan Sporten.app bijvoorbeeld koppelen aan haar bankrekening, haar sportbond of
-haar nieuwsbriefdienst. Dan gaan er in opdracht van uw vereniging gegevens heen en weer. Welke
-koppelingen er zijn en om welke gegevens het gaat, staat in de
+haar nieuwsbriefdienst. Dan gaan er in opdracht van uw vereniging gegevens heen en weer. Wie de
+financiën van uw vereniging mag zien, kan ook een eigen AI-assistent koppelen, tenzij uw
+vereniging dat uitzet. De aanbieder daarvan kan gegevens buiten de Europese Economische Ruimte
+verwerken. Welke koppelingen er zijn en om welke gegevens het gaat, staat in de
 [lijst met koppelingen](https://sporten.app/subverwerkers).
 
 ## Hoe lang wij bewaren
@@ -190,4 +192,4 @@ versienummer en een datum.
 | 1 | 28 augustus 2026 | Eerste versie |
 | 2 | 26 november 2026 | Nieuw: melden, blokkeren en verwijderen in de clubchat; bewaren van chatberichten en meldingen, en zes maanden voor verwijderde berichten, bij "Hoe lang wij bewaren" |
 | 3 | 25 december 2026 | Verduidelijkt: IP-adres en browsergegevens staan in logbestanden, en hoe lang die blijven staan, bij "Hoe lang wij bewaren" |
-| 4 | 29 december 2026 | Nieuw: koppelingen die uw vereniging zelf legt, bij "Doorgeven aan anderen". Verduidelijkt: een vereniging kiest zelf of een tweede inlogstap verplicht is, bij "Beveiliging" |
+| 4 | 2 januari 2027 | Nieuw: koppelingen die uw vereniging of een gebruiker zelf legt, bij "Doorgeven aan anderen". Verduidelijkt: een vereniging kiest zelf of een tweede inlogstap verplicht is, bij "Beveiliging" |

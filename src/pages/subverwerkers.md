@@ -39,6 +39,7 @@ de versie hierboven gaat alleen over de subverwerkers.
 | Bankrekening | Igdrasil AB (Zweden) en Enable Banking Oy (Finland), die de rekening met toestemming van de rekeninghouder bij de bank uitlezen | Naar hen: naam en KvK-nummer van de vereniging. Van hen: rekeningnummer, saldo en de af- en bijschrijvingen, met naam, rekeningnummer en omschrijving van de tegenpartij |
 | Sportbond | De bond waarbij de vereniging is aangesloten | Naam, geslacht, geboortedatum, nationaliteit, adres, e-mailadres, telefoonnummer, bondsnummer, lidmaatschap en licentie, voor het vergelijken, aanmelden, wijzigen en afmelden van leden; en de facturen van de bond |
 | Nieuwsbrief | Laposta, met het eigen account van de vereniging | E-mailadres en de gegevens die de vereniging daarvoor kiest, zoals naam, lidsoort en groepen; en wie zich afmeldt |
+| AI-assistent | Claude, ChatGPT, Grok of Mistral, met het eigen account van de gebruiker die hem koppelt | Naar de assistent: wat deze gebruiker van de financiën mag zien, zoals facturen, declaraties, bankmutaties, vergoedingen, begroting en jaarcijfers, met de namen en omschrijvingen die daarin staan. Rekeningnummers en e-mailadressen maken wij onleesbaar voor zover wij ze herkennen. Van de assistent: voorstellen en concepten, die een gebruiker zelf nakijkt. De vereniging kan dit voor iedereen uitzetten |
 
 ## Wat wij zelf doen
 
