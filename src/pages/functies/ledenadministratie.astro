@@ -2,14 +2,27 @@
 import Basis from '../../layouts/Basis.astro';
 import WhatsAppLink from '../../components/WhatsAppLink.astro';
 import PortaalBeeld from '../../components/PortaalBeeld.astro';
+import { registreren } from '../../data/registreren';
 
 const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 
 const titel = 'Ledenadministratie voor je sportclub of vereniging | Sporten.app';
 const beschrijving =
-  'Ledenadministratie voor je sportclub: aanmeldformulier, lidsoorten, gezinnen en een ledenlijst met filters. Wij zetten je ledenlijst over.';
+  'Ledenadministratie voor je sportclub: aanmeldformulier, lidsoorten, toestemmingen en een ledenlijst met filters. Wij zetten je Excel-lijst over.';
 
 const vragen = [
+  {
+    v: 'Is er een gratis ledenadministratie voor verenigingen?',
+    a: 'Voor een kleine club is een ledenlijst in Excel vaak genoeg, en die kost niets. In onze kennisbank download je er een. Sporten.app is betaald: de eerste twee maanden zijn gratis, daarna betaal je vanaf € 149 per jaar, met alle functies.',
+  },
+  {
+    v: 'Wat hoort er in een ledenadministratie?',
+    a: 'De naam, het adres, de geboortedatum, het e-mailadres en het telefoonnummer van elk lid, de lidsoort, de datum waarop iemand lid werd en de datum van opzeggen. Daarnaast het bondsnummer als je bond dat gebruikt, en welke toestemmingen iemand gaf. Leg niet meer vast dan je nodig hebt.',
+  },
+  {
+    v: 'Hoe lang bewaar je de gegevens van oud-leden?',
+    a: 'Niet langer dan nodig. Het advies aan sportverenigingen is: in elk geval niet langer dan twee jaar nadat iemand is gestopt. Facturen en boekingen bewaar je zeven jaar, vanwege de fiscale bewaarplicht.',
+  },
   {
     v: 'Kunnen we de ledenlijst meenemen als we stoppen?',
     a: 'Ja. Je exporteert de ledenlijst als CSV-spreadsheet, wanneer je wilt.',
@@ -67,13 +80,24 @@ const structuredData = JSON.stringify({
 
     <h1>Ledenadministratie voor je sportvereniging</h1>
     <p>
-      Met de ledenadministratie van Sporten.app houd je de ledenlijst van je sportclub bij.
+      Met de ledenadministratie van Sporten.app houd je de ledenlijst van je sportclub bij. Nieuwe leden melden
+      zich aan via een formulier, leden passen hun eigen adres aan, en de penningmeester factureert vanuit
+      dezelfde lijst.
     </p>
-    <p>
-      Het is een programma voor je ledenlijst, gekoppeld aan de contributie, de boekhouding en de
-      <a href={`${basis}functies/ledenapp/`}>app</a> waarin je leden zich aanmelden voor trainingen.
-    </p>
-  </div></div>
+    <div class="cta-rij" style="margin-top:22px">
+      <a class="knop" href={registreren}>Registreer je vereniging</a>
+      <a class="knop rand" href={`${basis}prijzen/`}>Bekijk de prijzen</a>
+    </div>
+    <p class="fijn">De eerste twee maanden zijn gratis.</p>
+  </div>
+    <PortaalBeeld
+      bovenaan
+      naam="ledenlijst" breed={[2132, 1116]} smal={[872, 1214]}
+      alt="De ledenlijst in het beheerportaal: een tabel met tien van de 82 leden, met een zoekveld en knoppen om te filteren en te exporteren"
+    >
+      De ledenlijst in het beheerportaal. De vereniging en de leden op deze pagina zijn verzonnen.
+    </PortaalBeeld>
+  </div>
 
   <section>
     <div class="container">
@@ -95,6 +119,12 @@ const structuredData = JSON.stringify({
           <p>Meldt iemand zich aan op de ledenvergadering of bij de eerste training, dan voeg je hem zelf toe.</p>
         </div>
       </div>
+      <PortaalBeeld
+        naam="aanmeldingen" breed={[1704, 626]} smal={[780, 924]}
+        alt="Het scherm Aanmeldingen met drie mensen die lid willen worden: naam, geboortedatum, e-mailadres en het moment van aanmelden"
+      >
+        Aanmeldingen die op het bestuur wachten. Het icoon rechts betekent dat iemand er een opmerking bij schreef.
+      </PortaalBeeld>
     </div>
   </section>
 
@@ -103,8 +133,8 @@ const structuredData = JSON.stringify({
       <h2>Lidsoorten en gezinnen</h2>
       <p>
         Een vereniging heeft meestal meer dan één soort lid: senioren, junioren, donateurs, proefleden. Je
-        maakt de lidsoorten aan die bij jouw club passen. Per lidsoort stel je in of die meetelt voor de
-        prijs van Sporten.app.
+        maakt de lidsoorten aan die bij jouw club passen. Per lidsoort stel je in of iemand zich voor trainingen mag
+        inschrijven en of hij meetelt in het ledenaantal. Dat aantal bepaalt ook de prijs van Sporten.app.
       </p>
       <p>
         Meldt een ouder zijn kinderen mee aan bij het aanmeldformulier, dan staat het gezin samen in de
@@ -114,7 +144,19 @@ const structuredData = JSON.stringify({
         Een lid dat vorig seizoen stopte en nu terugkomt, zet je terug in de ledenlijst. Dat scheelt
         typewerk.
       </p>
-    </div></div>
+      <h3>Groepen</h3>
+      <p>
+        Wil je een training alleen aan een deel van de club laten zien, dan maak je een groep. Je zet de leden er zelf
+        in, of je kiest een leeftijd. Zo'n leeftijdsgroep houdt zichzelf bij: wie jarig is geweest, schuift vanzelf door.
+      </p>
+    </div>
+      <PortaalBeeld
+        naam="lidsoort-jeugdlid" breed={[1704, 1336]} smal={[780, 1724]}
+        alt="De instellingen van de lidsoort Jeugdlid: mag zich inschrijven, telt mee in het ledenaantal, tot en met 15 jaar. Daaronder wat een jeugdlid in 2026 betaalt: clubcontributie € 145, NTB-afdracht € 28 en eenmalig € 25 inschrijfgeld"
+      >
+        De lidsoort Jeugdlid, met eronder wat een jeugdlid volgens de contributieregels betaalt.
+      </PortaalBeeld>
+    </div>
   </section>
 
   <section>
@@ -128,12 +170,18 @@ const structuredData = JSON.stringify({
         Leden houden hun eigen gegevens bij. Verhuist iemand, dan past hij zijn naam, adres en noodcontacten
         zelf aan in de <a href={`${basis}functies/ledenapp/`}>app</a>. Zo hoeft de secretaris minder mutaties zelf bij te houden.
       </p>
+      <h3>Wie mag er op de foto?</h3>
+      <p>
+        Leden geven in de app toestemming voor bijvoorbeeld foto's en de nieuwsbrief, en trekken die daar ook weer in.
+        Voordat de foto's van het toernooi op de site gaan, filter je de ledenlijst op "Zonder toestemming voor". Dan zie je
+        wie er niet herkenbaar op mag.
+      </p>
     </div>
       <PortaalBeeld
-        naam="ledenlijst" breed={[2132, 1116]} smal={[872, 1214]}
-        alt="De ledenlijst in het beheerportaal: een tabel met tien van de 82 leden, met een zoekveld en knoppen om te filteren en te exporteren"
+        naam="leden-zonder-toestemming" breed={[1704, 1142]} smal={[780, 1270]}
+        alt="De ledenlijst met het filter Zonder toestemming voor Beeldmateriaal: 21 leden, met naam, e-mailadres en lidsoort"
       >
-        De ledenlijst in het beheerportaal. De vereniging en de leden zijn verzonnen.
+        De leden die geen toestemming gaven voor beeldmateriaal.
       </PortaalBeeld>
     </div>
   </section>
@@ -158,7 +206,14 @@ const structuredData = JSON.stringify({
           <p>Noodcontacten en documenten van een lid zie je alleen met een apart recht. Dat recht geef je aan wie het nodig heeft.</p>
         </div>
       </div>
-      <p class="sectie-intro">
+      <PortaalBeeld
+        naam="rollen-en-rechten" breed={[2336, 1368]} smal={[1600, 1088]}
+        alt="Het scherm Rollen: een tabel met per rol, zoals bestuur, kascommissie en penningmeester, een vinkje bij elk recht"
+      >
+        Per rol vink je aan wat iemand mag zien en doen.
+      </PortaalBeeld>
+      <p class="sectie-intro" style="margin-top:28px">
+        Komt er een nieuwe penningmeester, dan leidt het portaal hem in vier stappen door wat hij overneemt.
         Hoe we met de gegevens van je leden omgaan, lees je op de pagina over de <a href={`${basis}avg/`}>AVG</a>.
       </p>
     </div>
@@ -177,11 +232,19 @@ const structuredData = JSON.stringify({
 
   <section class="vlak">
     <div class="container"><div class="lees">
-      <h2>Wij zetten je ledenlijst over</h2>
+      <h2>Van Excel naar Sporten.app</h2>
       <p>
-        Je stuurt ons je ledenlijst als spreadsheet, dan voeren wij de leden in. Zij krijgen een mail
-        waarmee ze inloggen. Dit kost niets extra. Hoe het overzetten verloopt, lees je bij
-        <a href={`${basis}overstappen/`}>overstappen</a>.
+        Veel verenigingen beginnen met een ledenlijst in Excel, en voor een kleine club is dat prima. Lastig wordt het
+        als de penningmeester, de trainers en de secretaris elk hun eigen versie hebben en niemand weet welke klopt.
+      </p>
+      <p>
+        Je stuurt ons je spreadsheet, dan voeren wij de leden in. Zij krijgen een mail waarmee ze inloggen. Dit kost
+        niets extra. Hoe het overzetten verloopt, lees je bij <a href={`${basis}overstappen/`}>overstappen</a>.
+      </p>
+      <p>
+        Wil je eerst je lijst op orde brengen? Download de
+        <a href={`${basis}kennisbank/ledenadministratie-excel/`}>gratis ledenlijst in Excel</a>, of lees
+        <a href={`${basis}kennisbank/ledenadministratie-bijhouden/`}>hoe je een ledenadministratie bijhoudt</a>.
       </p>
     </div></div>
   </section>
@@ -209,12 +272,19 @@ const structuredData = JSON.stringify({
         Met andere sportbonden is er nog geen koppeling. Meldingen aan die bond doe je zoals je nu gewend bent.
         Meer over <a href={`${basis}voor/triathlonverenigingen/`}>Sporten.app voor triathlonverenigingen</a>.
       </p>
-    </div></div>
+    </div>
+      <PortaalBeeld
+        naam="ntb-taken" breed={[1704, 1620]} smal={[780, 1938]}
+        alt="Het scherm Koppeling met NTB in het beheerportaal: bovenaan staat dat er nog 12 dagen zijn om af te melden, daaronder de leden die zijn gestopt, elk met een knop Afmelden bij de NTB"
+      >
+        De taken voor de NTB, begin december.
+      </PortaalBeeld>
+    </div>
   </section>
 
   <section class="vlak">
     <div class="container">
-      <h2>Vragen van secretarissen</h2>
+      <h2>Veelgestelde vragen over de ledenadministratie</h2>
       <div class="faq">
         {vragen.map(({ v, a }) => (
           <details>
@@ -238,3 +308,7 @@ const structuredData = JSON.stringify({
     </div>
   </section>
 </Basis>
+
+<style>
+  .kopblok .fijn { margin-top: 12px; font-size: 14px; }
+</style>

@@ -1,7 +1,7 @@
 ---
 import Basis from '../../layouts/Basis.astro';
 import WhatsAppLink from '../../components/WhatsAppLink.astro';
-import ChatTelefoon from '../../components/ChatTelefoon.astro';
+import AppBeeld from '../../components/AppBeeld.astro';
 import StoreBadges from '../../components/StoreBadges.astro';
 
 const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
@@ -72,7 +72,18 @@ const structuredData = JSON.stringify({
       <a href={`${basis}functies/ledenadministratie/`}>ledenadministratie</a> staat, kan inloggen.
     </p>
     <StoreBadges />
-  </div></div>
+  </div>
+    <div class="beelden">
+      <AppBeeld
+        bovenaan
+        beelden={[
+          { naam: 'ledenapp-agenda', alt: 'De agenda in de ledenapp: een zwemtraining, duurrit, looptraining en wisseltraining, elk met het aantal deelnemers en de knoppen Ja en Nee', bijschrift: 'De agenda. Met Ja of Nee laat je weten of je komt.' },
+          { naam: 'ledenapp-aanmelden-training', alt: 'Een zwemtraining in de ledenapp, met de trainer, de plek, de uitleg en de lijst van veertien deelnemers', bijschrift: 'Een training, met de trainer en wie er komt.' },
+        ]}
+      />
+      <p class="fijn">De vereniging en de leden op de beelden zijn verzonnen.</p>
+    </div>
+  </div>
 
   <section>
     <div class="container">
@@ -132,11 +143,13 @@ const structuredData = JSON.stringify({
       <div class="lees">
         <h2>Clubchat zonder appgroepen</h2>
         <p>
-          Elke activiteit en elke groep heeft een eigen chat. In de chat van de baantraining op dinsdag
-          zie je wie de pionnen meeneemt.
+          Elke activiteit en elke groep heeft een eigen chat. In de chat van de duurrit op zaterdag
+          spreek je af hoe laat je vertrekt en welke route je neemt.
         </p>
       </div>
-      <div class="hero-beeld"><ChatTelefoon /></div>
+      <div class="chatbeeld">
+        <AppBeeld beelden={[{ naam: 'ledenapp-groepschat', alt: 'De chat bij een duurrit in de ledenapp: leden spreken af hoe laat ze vertrekken en welke route ze nemen' }]} />
+      </div>
     </div>
   </section>
 
@@ -196,3 +209,9 @@ const structuredData = JSON.stringify({
     </div>
   </section>
 </Basis>
+
+<style>
+  .beelden { margin-top: 32px; }
+  .fijn { margin-top: 14px; font-size: 14px; color: var(--dim); }
+  .chatbeeld { display: flex; justify-content: center; }
+</style>

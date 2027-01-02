@@ -1,0 +1,148 @@
+---
+import Artikel from '../../layouts/Artikel.astro';
+import WhatsAppLink from '../../components/WhatsAppLink.astro';
+import DeelLinks from '../../components/DeelLinks.astro';
+
+const basis = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+const lijst = `${basis}documenten/ledenlijst-vereniging.xlsx`;
+
+const vragen = [
+  {
+    v: 'Is deze ledenlijst echt gratis?',
+    a: 'Ja. Je downloadt hem zonder account en past hem aan zoals je wilt, ook als je vereniging Sporten.app niet gebruikt.',
+  },
+  {
+    v: 'Werkt de ledenlijst ook in Google Spreadsheets of LibreOffice?',
+    a: 'Het is een gewoon xlsx-bestand, dat je ook in Google Spreadsheets en LibreOffice kunt openen. Let bij een online bestand op met wie je het deelt: kies personen, geen openbare link.',
+  },
+  {
+    v: 'Mag je een ledenlijst in Excel bijhouden van de AVG?',
+    a: 'Ja. De AVG schrijft geen programma voor. Je moet de gegevens wel goed beveiligen, niet meer vastleggen dan nodig en ze op tijd weggooien.',
+  },
+];
+---
+
+<Artikel slug="ledenadministratie-excel" vragen={vragen} leesOok={['ledenadministratie-bijhouden', 'contributie-innen']}
+  bronnen={[
+    { naam: 'NTB: veelgestelde vragen over de AVG voor sportverenigingen (pdf)', url: 'https://www.triathlonbond.nl/wp-content/uploads/download-privacywetgeving-faq-avg-sportverenigingen.pdf' },
+    { naam: 'Rijksoverheid: welke organisaties mogen mijn burgerservicenummer gebruiken?', url: 'https://www.rijksoverheid.nl/onderwerpen/privacy-en-persoonsgegevens/vraag-en-antwoord/welke-organisaties-mogen-mijn-burgerservicenummer-bsn-gebruiken' },
+  ]}>
+  <Fragment slot="inleiding">
+    <p>
+      Voor een kleine vereniging is een spreadsheet vaak genoeg. Hier download je een ledenlijst die je meteen kunt
+      invullen, en lees je welke kolommen je nodig hebt en wanneer Excel begint te knellen.
+    </p>
+    <p class="download">
+      <a href={lijst} download>Download de ledenlijst (Excel)</a>
+    </p>
+  </Fragment>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Wat zit er in de ledenlijst?</h2>
+      <figure class="blad">
+        <img src={`${basis}img/kennisbank/ledenlijst-excel-voorbeeld.webp`} width="1258" height="121" loading="lazy" decoding="async"
+          alt="Het blad Leden in de spreadsheet, met de kolommen lidnummer, voornaam, tussenvoegsel, achternaam, geboortedatum, adres en woonplaats en drie verzonnen leden" />
+        <figcaption>Het eerste deel van het blad Leden, met de drie voorbeelden.</figcaption>
+      </figure>
+      <p>Het bestand heeft drie bladen.</p>
+      <ul class="opsom">
+        <li><strong>Leden.</strong> Eén rij per lid, met keuzelijsten voor de lidsoort en de toestemming voor foto's. Een datum die niet kan, weigert het bestand.</li>
+        <li><strong>Overzicht.</strong> Telt de leden per lidsoort. Je ziet ook bij hoeveel leden een e-mailadres of geboortedatum ontbreekt, en wie langer dan twee jaar geleden is gestopt.</li>
+        <li><strong>Uitleg.</strong> De afspraken op een rij, voor wie de lijst na jou overneemt.</li>
+      </ul>
+      <p>Er staan drie verzonnen leden in als voorbeeld. Haal die weg voordat je begint.</p>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Welke kolommen heb je nodig?</h2>
+      <div class="tabelwikkel past">
+        <table class="data">
+          <thead><tr><th>Kolom</th><th>Waarvoor</th></tr></thead>
+          <tbody>
+            <tr><td>Lidnummer</td><td>Houdt twee leden met dezelfde naam uit elkaar.</td></tr>
+            <tr><td>Voornaam, tussenvoegsel, achternaam</td><td>In drie losse kolommen, zodat je op achternaam kunt sorteren.</td></tr>
+            <tr><td>Geboortedatum</td><td>Voor de leeftijdsgroep en het jeugdtarief.</td></tr>
+            <tr><td>Adres, e-mail, telefoon</td><td>Voor de uitnodiging van de ledenvergadering, de factuur en een training die niet doorgaat.</td></tr>
+            <tr><td>Lidsoort</td><td>Bepaalt meestal de contributie.</td></tr>
+            <tr><td>Lid sinds, opgezegd per</td><td>Zo weet je wie er op een bepaalde dag lid was.</td></tr>
+            <tr><td>Bondsnummer</td><td>Alleen als je sportbond ermee werkt.</td></tr>
+            <tr><td>Toestemming foto's</td><td>Wie er herkenbaar op de website mag.</td></tr>
+            <tr><td>Ouder of verzorger</td><td>Bij jeugdleden: wie je belt en wie de factuur krijgt.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Gebruik je een kolom nooit, haal hem dan weg. Wat je niet vastlegt, hoef je ook niet te beveiligen.</p>
+
+      <h3>Wat er niet in hoort</h3>
+      <ul class="opsom kruis">
+        <li>Het burgerservicenummer. Buiten de overheid mag dat alleen als een wet het toestaat, en voor een lidmaatschap is dat niet zo.</li>
+        <li>Medische gegevens, of een kopie van een identiteitsbewijs.</li>
+        <li>Opmerkingen over een lid die je niet hardop tegen hem zou zeggen. Ieder lid mag zijn gegevens opvragen.</li>
+      </ul>
+    </div></div>
+  </section>
+
+  <section>
+    <div class="container"><div class="lees">
+      <h2>Zo houd je de lijst bruikbaar</h2>
+      <ol class="opsom cijfers">
+        <li><strong>Eén bestand, op één plek.</strong> Zet het in een gedeelde map waar alleen het bestuur bij kan. Mail geen kopieën rond, want dan is er al snel meer dan één versie.</li>
+        <li><strong>Eén persoon werkt hem bij.</strong> Anderen geven wijzigingen aan hem of haar door.</li>
+        <li><strong>Een wachtwoord op het bestand.</strong> In Excel zit dat onder Bestand, Info, Werkmap beveiligen. Stuur het wachtwoord niet in dezelfde mail mee.</li>
+        <li><strong>Stuur nooit de hele lijst door.</strong> Heeft de trainer een lijstje nodig, maak dan een kopie met alleen de namen en telefoonnummers van zijn groep.</li>
+        <li><strong>Loop de lijst twee keer per jaar na.</strong> Bijvoorbeeld vóór de contributieronde en vóór de ledenvergadering.</li>
+      </ol>
+      <p>
+        Wat je vastlegt en hoe lang je het bewaart, staat uitgebreider in
+        <a href={`${basis}kennisbank/ledenadministratie-bijhouden/`}>ledenadministratie bijhouden</a>.
+      </p>
+    </div></div>
+  </section>
+
+  <section class="vlak">
+    <div class="container"><div class="lees">
+      <h2>Wanneer is Excel niet meer genoeg?</h2>
+      <p>
+        Dat hangt minder af van het aantal leden dan van het aantal mensen dat met de lijst werkt. Deze dingen wijzen erop
+        dat de spreadsheet te klein wordt:
+      </p>
+      <ul class="opsom">
+        <li>De penningmeester en de secretaris hebben allebei een eigen lijst, en die zijn niet gelijk.</li>
+        <li>Je typt aanmeldingen over uit een mail of een papieren formulier.</li>
+        <li>Je bent avonden kwijt aan het maken van de contributiefacturen.</li>
+        <li>Leden vragen je om hun nieuwe adres door te voeren, terwijl ze dat zelf zouden kunnen.</li>
+        <li>Na een bestuurswissel weet niemand wie het bestand nog op zijn laptop heeft staan.</li>
+      </ul>
+      <p>
+        Herken je hier weinig van? Blijf dan gerust bij Excel. Dat scheelt geld, en niemand hoeft iets nieuws te leren.
+      </p>
+      <p>
+        Herken je er meer, kijk dan naar een programma voor <a href={`${basis}functies/ledenadministratie/`}>ledenadministratie</a>.
+        Bij Sporten.app stuur je de spreadsheet die je al hebt, en voeren wij de leden in. Het kost vanaf € 149 per jaar, en de eerste
+        twee maanden zijn gratis.
+      </p>
+      <DeelLinks url="https://sporten.app/kennisbank/ledenadministratie-excel/" tekst="Ledenadministratie in Excel, met gratis ledenlijst" aan="de secretaris van je vereniging" />
+    </div></div>
+  </section>
+
+  <section slot="afsluiting">
+    <div class="container">
+      <h2>Groeit je lijst uit zijn jasje?</h2>
+      <p class="sectie-intro">In een half uur videobellen laten we zien hoe je ledenlijst er in Sporten.app uitziet.</p>
+      <div class="cta-rij">
+        <a class="knop" href="mailto:info@sporten.app?subject=Videobellen%20over%20de%20ledenadministratie">Plan een gesprek</a>
+        <a class="knop rand" href={`${basis}overstappen/`}>Zo stap je over</a>
+        <WhatsAppLink klasse="knop rand" tekst="WhatsApp ons" />
+      </div>
+    </div>
+  </section>
+</Artikel>
+
+<style>
+  .blad { margin: 18px 0; }
+  .blad img { display: block; width: 100%; height: auto; padding: 10px; background: #fff; border: 1px solid var(--rand); border-radius: 10px; }
+  .blad figcaption { margin-top: 8px; font-size: 14px; color: var(--dim); }
+</style>

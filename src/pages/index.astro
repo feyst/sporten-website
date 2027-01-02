@@ -1,7 +1,7 @@
 ---
 import Basis from '../layouts/Basis.astro';
 import FinancienScherm from '../components/FinancienScherm.astro';
-import ChatTelefoon from '../components/ChatTelefoon.astro';
+import AppBeeld from '../components/AppBeeld.astro';
 import StoreBadges from '../components/StoreBadges.astro';
 import { registreren } from '../data/registreren';
 import WhatsAppLink from '../components/WhatsAppLink.astro';
@@ -353,8 +353,8 @@ const structuredData = JSON.stringify({
 
   <section class="vlak leden" id="leden">
     <div class="container">
-      <div>
-        <ChatTelefoon />
+      <div class="app-in-beeld">
+        <AppBeeld beelden={[{ naam: 'ledenapp-agenda', alt: 'De agenda in de ledenapp van Sporten.app: vier trainingen, elk met het aantal deelnemers en de knoppen Ja en Nee', bijschrift: 'De agenda van een verzonnen vereniging.' }]} />
       </div>
       <div>
         <h2>Voor je leden</h2>
@@ -479,4 +479,5 @@ const structuredData = JSON.stringify({
     .verhaal .container { grid-template-columns: 1fr; }
     .verhaal-beeld img { max-width: 280px; }
   }
+  .app-in-beeld { display: flex; justify-content: center; }
 </style>
